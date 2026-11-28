@@ -1,0 +1,191 @@
+{
+  "scenario": "worker-recovery",
+  "runId": "29ee1b02-d650-478c-b631-3b3f0596ba54",
+  "engineExecuted": true,
+  "workerExitCode": 73,
+  "crashCheckpoint": {
+    "jobKey": "2251799813760676",
+    "processInstanceKey": "2251799813760547",
+    "elementId": "F2_Save",
+    "persistedResult": {
+      "status": "applied",
+      "validationErrors": [],
+      "errors": [],
+      "candidateProduct": {
+        "allergens": [],
+        "available": true,
+        "category": "Vegetables",
+        "description": "Carrots sold by the box",
+        "endDate": "2026-11-30",
+        "farmOrigin": "Demo Bristol farm",
+        "name": "Local carrots",
+        "organicClaim": false,
+        "price": 2.5,
+        "processedChangeIds": [],
+        "producerId": "demo-producer",
+        "productId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+        "published": true,
+        "quantity": 6,
+        "startDate": "2026-11-01",
+        "version": 1
+      },
+      "product": {
+        "allergens": [],
+        "available": true,
+        "category": "Vegetables",
+        "description": "Carrots sold by the box",
+        "endDate": "2026-11-30",
+        "farmOrigin": "Demo Bristol farm",
+        "name": "Local carrots",
+        "organicClaim": false,
+        "price": 2.5,
+        "processedChangeIds": [],
+        "producerId": "demo-producer",
+        "productId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+        "published": true,
+        "quantity": 6,
+        "startDate": "2026-11-01",
+        "version": 1
+      },
+      "commitConfirmed": true,
+      "followUpRequired": false
+    },
+    "stage": "DB committed; job completion not sent"
+  },
+  "assertions": [
+    {
+      "check": "worker process stopped after DB commit",
+      "passed": true
+    },
+    {
+      "check": "the same expired job is completed by a new worker",
+      "passed": true
+    },
+    {
+      "check": "recovery does not apply the stock update twice",
+      "passed": true
+    },
+    {
+      "check": "the availability projection catches up after recovery",
+      "passed": true
+    }
+  ],
+  "allAssertionsPassed": true,
+  "producerInstances": [
+    {
+      "processDefinitionId": "F2_ProducerProcess_S3",
+      "processDefinitionName": "Producer stock and sale-date request | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:18.115Z",
+      "endDate": "2026-11-25T22:54:25.832Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760533",
+      "processDefinitionKey": "2251799813756726",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760533",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "platformInstances": [
+    {
+      "processDefinitionId": "F2_Process_S3",
+      "processDefinitionName": "F2 - Inventory and seasonal availability | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:18.128Z",
+      "endDate": "2026-11-25T22:54:25.846Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760547",
+      "processDefinitionKey": "2251799813756725",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760547",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "stateSnapshots": [
+    {
+      "label": "after new worker recovered the expired job",
+      "product": {
+        "allergens": [],
+        "available": true,
+        "category": "Vegetables",
+        "description": "Carrots sold by the box",
+        "endDate": "2026-11-30",
+        "farmOrigin": "Demo Bristol farm",
+        "name": "Local carrots",
+        "organicClaim": false,
+        "price": 2.5,
+        "processedChangeIds": [],
+        "producerId": "demo-producer",
+        "productId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+        "published": true,
+        "quantity": 6,
+        "startDate": "2026-11-01",
+        "version": 1
+      },
+      "customerAvailability": {
+        "product_id": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+        "version": 1,
+        "available": 1
+      },
+      "followUps": [],
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54"
+    }
+  ],
+  "completedJobs": [
+    {
+      "jobKey": "2251799813760543",
+      "elementId": "F2_RequestContext",
+      "processInstanceKey": "2251799813760533",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760562",
+      "elementId": "F2_Load",
+      "processInstanceKey": "2251799813760547",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760582",
+      "elementId": "F2_SendContext",
+      "processInstanceKey": "2251799813760547",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760676",
+      "elementId": "F2_Save",
+      "processInstanceKey": "2251799813760547",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760723",
+      "elementId": "F2_Sync",
+      "processInstanceKey": "2251799813760547",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760732",
+      "elementId": "F2_Notify",
+      "processInstanceKey": "2251799813760547",
+      "requestId": "recovery-29ee1b02-d650-478c-b631-3b3f0596ba54",
+      "state": "COMPLETED"
+    }
+  ],
+  "scope": "One controlled process exit after SQLite commit and before real job completion; not a claim about every network failure window"
+}

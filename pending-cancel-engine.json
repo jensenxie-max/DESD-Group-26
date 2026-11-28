@@ -1,0 +1,207 @@
+{
+  "scenario": "pending-cancel",
+  "runId": "974acb0c-dc39-4d2a-9301-12a603a56026",
+  "engineExecuted": true,
+  "assertions": [
+    {
+      "check": "pending listing is not published",
+      "passed": true
+    },
+    {
+      "check": "a real follow-up user task exists",
+      "passed": true
+    },
+    {
+      "check": "follow-up is persisted before the human decision",
+      "passed": true
+    },
+    {
+      "check": "cancelled verification never publishes",
+      "passed": true
+    },
+    {
+      "check": "cancellation is persisted",
+      "passed": true
+    }
+  ],
+  "allAssertionsPassed": true,
+  "producerInstances": [
+    {
+      "processDefinitionId": "F1_ProducerProcess_S3",
+      "processDefinitionName": "Producer - Submit and correct product details | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:10.441Z",
+      "endDate": "2026-11-25T22:54:12.077Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760001",
+      "processDefinitionKey": "2251799813756723",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760001",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "platformInstances": [
+    {
+      "processDefinitionId": "F1_Process_S3",
+      "processDefinitionName": "F1 - Marketplace product validation and publication | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:10.773Z",
+      "endDate": "2026-11-25T22:54:12.079Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760028",
+      "processDefinitionKey": "2251799813756724",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760028",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "stateSnapshots": [
+    {
+      "label": "waiting for verification follow-up",
+      "product": null,
+      "customerAvailability": null,
+      "followUps": [
+        {
+          "assignedRole": "Catalogue and producer support",
+          "createdAt": "2026-11-25T22:54:11.712087+00:00",
+          "followUpRequired": true,
+          "followUpStatus": "pending",
+          "pendingReason": "provider_unavailable",
+          "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "status": "verification_pending",
+          "updatedAt": "2026-11-25T22:54:11.712087+00:00",
+          "verificationMode": "mock",
+          "verificationStatus": "unavailable"
+        }
+      ],
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026"
+    },
+    {
+      "label": "after follow-up cancel",
+      "product": null,
+      "customerAvailability": null,
+      "followUps": [
+        {
+          "assignedRole": "Catalogue and producer support",
+          "createdAt": "2026-11-25T22:54:11.712087+00:00",
+          "followUpNotes": "Producer withdraws this demo request",
+          "followUpRequired": false,
+          "followUpStatus": "cancelled",
+          "pendingReason": "follow_up_cancelled",
+          "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "status": "verification_cancelled",
+          "updatedAt": "2026-11-25T22:54:12.066893+00:00",
+          "verificationMode": "mock",
+          "verificationStatus": "unavailable"
+        }
+      ],
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026"
+    }
+  ],
+  "taskCompletions": [
+    {
+      "userTaskKey": "2251799813760013",
+      "elementId": "F1_Submit",
+      "method": "REST user-task completion",
+      "variables": {
+        "details": {
+          "name": "Local carrots",
+          "description": "Carrots sold by the box",
+          "category": "Vegetables",
+          "farmOrigin": "Demo Bristol farm",
+          "price": 2.5,
+          "quantity": 10,
+          "startDate": "2026-11-01",
+          "endDate": "2026-11-30",
+          "organicClaim": true,
+          "allergens": [],
+          "certificationReference": "DEMO-UNAVAILABLE"
+        },
+        "allergenEntries": []
+      }
+    },
+    {
+      "userTaskKey": "2251799813760094",
+      "elementId": "F1_ReviewPending",
+      "method": "REST user-task completion",
+      "variables": {
+        "followUpDecision": "cancel",
+        "verificationOutcome": "verified",
+        "followUpNotes": "Producer withdraws this demo request"
+      }
+    }
+  ],
+  "completedJobs": [
+    {
+      "jobKey": "2251799813760024",
+      "elementId": "F1_SendDetails",
+      "processInstanceKey": "2251799813760001",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760046",
+      "elementId": "F1_Validate",
+      "processInstanceKey": "2251799813760028",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760074",
+      "elementId": "F1_Verify",
+      "processInstanceKey": "2251799813760028",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760087",
+      "elementId": "F1_Pending",
+      "processInstanceKey": "2251799813760028",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760110",
+      "elementId": "F1_ClosePending",
+      "processInstanceKey": "2251799813760028",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760115",
+      "elementId": "F1_PendingNotify",
+      "processInstanceKey": "2251799813760028",
+      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "state": "COMPLETED"
+    }
+  ],
+  "followUp": {
+    "assignedRole": "Catalogue and producer support",
+    "createdAt": "2026-11-25T22:54:11.712087+00:00",
+    "followUpNotes": "Producer withdraws this demo request",
+    "followUpRequired": false,
+    "followUpStatus": "cancelled",
+    "pendingReason": "follow_up_cancelled",
+    "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+    "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+    "status": "verification_cancelled",
+    "updatedAt": "2026-11-25T22:54:12.066893+00:00",
+    "verificationMode": "mock",
+    "verificationStatus": "unavailable"
+  },
+  "formInteraction": "REST completion of actual Camunda user tasks"
+}

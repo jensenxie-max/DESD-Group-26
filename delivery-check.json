@@ -1,0 +1,38 @@
+{
+  "allPassed": true,
+  "checks": [
+    {
+      "command": "python tools/build_sprint3_models.py --check",
+      "exitCode": 0
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "exitCode": 0
+    }
+  ],
+  "pythonTestsPassed": 87,
+  "engineExecuted": true,
+  "engineScenarios": 12,
+  "engineAssertionsPassed": 75,
+  "sourceHashes": {
+    "src/sprint3_runtime/api.py": "4760f3b0eaed9216328bc93a6240a1623f3529cb36cf2e4a0f6852546eed81f6",
+    "src/sprint3_runtime/business.py": "ea49d4017b6bc96b784c19939594da984aa1e1d16f6a5dee36a7485ad2d2189b",
+    "src/sprint3_runtime/exercise.py": "90944961e7fdbdd2f379bc18dc55c9a2dd36adbc7f24bb12b67fba99d8ad3b9d",
+    "src/sprint3_runtime/README.txt": "1930f3fe05b122a936d9b18a3a4af259be7eb393372fa756d9c59243607e772a",
+    "src/sprint3_runtime/store.py": "f39655bf2d087465ca14d9aa911ead68bfc7d042cdfdf0bb40f86bc25e88b41f",
+    "src/sprint3_runtime/worker.py": "477446c166d62db68513981f4cb1a5263bfdceb6d47c26bc1057298fc4d36752",
+    "src/sprint3_runtime/__init__.py": "465fd793f7deaaa9003579baaaec53b5ffe0c9205105ec72913d14ed01b526c5",
+    "src/sprint3_runtime/__main__.py": "848abe04860b22f276768b000203493c06b67a5efb563db065032b194a5b9572",
+    "models/sprint3/execution-manifest.json": "a9518336a30954565b39606015f4f1e1855fc16ff6afc68904e7874aa573ae0b",
+    "models/sprint3/F1-Sprint3.bpmn": "b6576a816913f5c1a5f777830684a4dfd623fa843bd72ca470181bbd8fe6def7",
+    "models/sprint3/F1-Sprint3.svg": "1c729e58d9000ddeaac977bce5aa8079823b689babd0bbad381d7695e3e2d957",
+    "models/sprint3/F2-Sprint3.bpmn": "c744ff9a3c45197dbbbe27f2d49a900f4b6fa0e554bf0b7325965b367b93304a",
+    "models/sprint3/F2-Sprint3.svg": "34447b44df6e16ac7e890a80395b9486abb121c985a70b5b81a5e56f49c54b40",
+    "models/sprint3/README.md": "fc29d7b366f165b2208a333a9f24444739baa864fa9b154b59fd9cdfb2a3082c",
+    "models/sprint3/forms/F1-Correct-Product-Details.form": "7d263f4a1a49d16f843d1b9477f04802e69cb80205094be23194643ccdfcfa21",
+    "models/sprint3/forms/F1-Product-Details.form": "3faaa691de216fbd5ddd371f505cefdca11b682337f2909e6742d765b8b6ac60",
+    "models/sprint3/forms/F1-Verification-Follow-up.form": "a97e5d9f7832d6ac5c2993619896a7ac41f044588f196fceb426ba7e1043aabd",
+    "models/sprint3/forms/F2-Stock-and-Sale-Dates.form": "0433c92936be584414d8ab2620415ad4b87de914cf8774b62d46469b402c9b85"
+  },
+  "scope": "Local checks rerun now; engine records read from captured scenarios, not rerun by this command"
+}

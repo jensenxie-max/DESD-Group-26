@@ -1,0 +1,127 @@
+{
+  "scenario": "product_not_found",
+  "runId": "66e32a2c-e07a-4474-b231-b501e8a13451",
+  "engineExecuted": true,
+  "assertions": [
+    {
+      "check": "expected context error is returned",
+      "passed": true
+    },
+    {
+      "check": "a rejection message reaches the producer",
+      "passed": true
+    },
+    {
+      "check": "producer and platform finish without an incident",
+      "passed": true
+    },
+    {
+      "check": "rejected context does not mutate product or projection",
+      "passed": true
+    },
+    {
+      "check": "rejected context never reaches a stock commit",
+      "passed": true
+    }
+  ],
+  "allAssertionsPassed": true,
+  "producerInstances": [
+    {
+      "processDefinitionId": "F2_ProducerProcess_S3",
+      "processDefinitionName": "Producer stock and sale-date request | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:16.056Z",
+      "endDate": "2026-11-25T22:54:16.409Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760373",
+      "processDefinitionKey": "2251799813756726",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760373",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "platformInstances": [
+    {
+      "processDefinitionId": "F2_Process_S3",
+      "processDefinitionName": "F2 - Inventory and seasonal availability | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:16.082Z",
+      "endDate": "2026-11-25T22:54:16.416Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813760387",
+      "processDefinitionKey": "2251799813756725",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813760387",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "stateSnapshots": [
+    {
+      "label": "before rejected context",
+      "product": null,
+      "customerAvailability": null,
+      "followUps": [],
+      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451"
+    },
+    {
+      "label": "after rejected context",
+      "product": null,
+      "customerAvailability": null,
+      "followUps": [],
+      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451"
+    }
+  ],
+  "completedJobs": [
+    {
+      "jobKey": "2251799813760383",
+      "elementId": "F2_RequestContext",
+      "processInstanceKey": "2251799813760373",
+      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760402",
+      "elementId": "F2_Load",
+      "processInstanceKey": "2251799813760387",
+      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813760421",
+      "elementId": "F2_RejectContext",
+      "processInstanceKey": "2251799813760387",
+      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "state": "COMPLETED"
+    }
+  ],
+  "contextResult": {
+    "contextAvailable": false,
+    "contextError": "product_not_found",
+    "errors": [
+      {
+        "field": "productId",
+        "message": "The requested product is unavailable."
+      }
+    ],
+    "followUpRequired": false,
+    "loadedVersion": null,
+    "product": null,
+    "productId": "context-66e32a2c-e07a-4474-b231-b501e8a13451",
+    "status": "context_rejected",
+    "update": {
+      "source": "producer"
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "scenario": "pending-retry",
+  "runId": "f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+  "engineExecuted": true,
+  "assertions": [
+    {
+      "check": "pending listing is not published",
+      "passed": true
+    },
+    {
+      "check": "a real follow-up user task exists",
+      "passed": true
+    },
+    {
+      "check": "follow-up is persisted before the human decision",
+      "passed": true
+    },
+    {
+      "check": "reverification publishes the product",
+      "passed": true
+    },
+    {
+      "check": "resolved verification closes the persisted follow-up",
+      "passed": true
+    },
+    {
+      "check": "the expected real verification attempts ran",
+      "passed": true
+    }
+  ],
+  "allAssertionsPassed": true,
+  "producerInstances": [
+    {
+      "processDefinitionId": "F1_ProducerProcess_S3",
+      "processDefinitionName": "Producer - Submit and correct product details | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:07.447Z",
+      "endDate": "2026-11-25T22:54:10.070Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813759841",
+      "processDefinitionKey": "2251799813756723",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813759841",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "platformInstances": [
+    {
+      "processDefinitionId": "F1_Process_S3",
+      "processDefinitionName": "F1 - Marketplace product validation and publication | Sprint 3",
+      "processDefinitionVersion": 3,
+      "processDefinitionVersionTag": null,
+      "startDate": "2026-11-25T22:54:07.787Z",
+      "endDate": "2026-11-25T22:54:10.075Z",
+      "state": "COMPLETED",
+      "suspendedDate": null,
+      "hasIncident": false,
+      "tenantId": "<default>",
+      "processInstanceKey": "2251799813759868",
+      "processDefinitionKey": "2251799813756724",
+      "parentProcessInstanceKey": null,
+      "parentElementInstanceKey": null,
+      "rootProcessInstanceKey": "2251799813759868",
+      "tags": [],
+      "businessId": null
+    }
+  ],
+  "stateSnapshots": [
+    {
+      "label": "waiting for verification follow-up",
+      "product": null,
+      "customerAvailability": null,
+      "followUps": [
+        {
+          "assignedRole": "Catalogue and producer support",
+          "createdAt": "2026-11-25T22:54:08.732761+00:00",
+          "followUpRequired": true,
+          "followUpStatus": "pending",
+          "pendingReason": "provider_unavailable",
+          "productId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+          "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+          "status": "verification_pending",
+          "updatedAt": "2026-11-25T22:54:08.732761+00:00",
+          "verificationMode": "mock",
+          "verificationStatus": "unavailable"
+        }
+      ],
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32"
+    },
+    {
+      "label": "after follow-up retry",
+      "product": {
+        "allergens": [],
+        "available": true,
+        "category": "Vegetables",
+        "certificationReference": "DEMO-UNAVAILABLE",
+        "description": "Carrots sold by the box",
+        "endDate": "2026-11-30",
+        "farmOrigin": "Demo Bristol farm",
+        "name": "Local carrots",
+        "organicClaim": true,
+        "price": 2.5,
+        "processedChangeIds": [],
+        "producerId": "demo-producer",
+        "productId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+        "published": true,
+        "quantity": 10,
+        "startDate": "2026-11-01",
+        "version": 0
+      },
+      "customerAvailability": {
+        "product_id": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+        "version": 0,
+        "available": 1
+      },
+      "followUps": [
+        {
+          "assignedRole": "Catalogue and producer support",
+          "createdAt": "2026-11-25T22:54:08.732761+00:00",
+          "followUpNotes": "Controlled fixture recovery",
+          "followUpRequired": false,
+          "followUpStatus": "resolved",
+          "pendingReason": null,
+          "productId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+          "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+          "status": "published",
+          "updatedAt": "2026-11-25T22:54:09.731048+00:00",
+          "verificationMode": "mock",
+          "verificationOutcomeUsed": "verified",
+          "verificationStatus": "verified"
+        }
+      ],
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32"
+    }
+  ],
+  "taskCompletions": [
+    {
+      "userTaskKey": "2251799813759853",
+      "elementId": "F1_Submit",
+      "method": "REST user-task completion",
+      "variables": {
+        "details": {
+          "name": "Local carrots",
+          "description": "Carrots sold by the box",
+          "category": "Vegetables",
+          "farmOrigin": "Demo Bristol farm",
+          "price": 2.5,
+          "quantity": 10,
+          "startDate": "2026-11-01",
+          "endDate": "2026-11-30",
+          "organicClaim": true,
+          "allergens": [],
+          "certificationReference": "DEMO-UNAVAILABLE"
+        },
+        "allergenEntries": []
+      }
+    },
+    {
+      "userTaskKey": "2251799813759934",
+      "elementId": "F1_ReviewPending",
+      "method": "REST user-task completion",
+      "variables": {
+        "followUpDecision": "retry",
+        "verificationOutcome": "verified",
+        "followUpNotes": "Controlled fixture recovery"
+      }
+    }
+  ],
+  "completedJobs": [
+    {
+      "jobKey": "2251799813759864",
+      "elementId": "F1_SendDetails",
+      "processInstanceKey": "2251799813759841",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759886",
+      "elementId": "F1_Validate",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759914",
+      "elementId": "F1_Verify",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759927",
+      "elementId": "F1_Pending",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759954",
+      "elementId": "F1_Verify",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759963",
+      "elementId": "F1_Publish",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759970",
+      "elementId": "F1_Availability",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    },
+    {
+      "jobKey": "2251799813759977",
+      "elementId": "F1_Notify",
+      "processInstanceKey": "2251799813759868",
+      "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+      "state": "COMPLETED"
+    }
+  ],
+  "followUp": {
+    "assignedRole": "Catalogue and producer support",
+    "createdAt": "2026-11-25T22:54:08.732761+00:00",
+    "followUpNotes": "Controlled fixture recovery",
+    "followUpRequired": false,
+    "followUpStatus": "resolved",
+    "pendingReason": null,
+    "productId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+    "requestId": "pending-f822e7f7-6a80-4040-b1fe-a2fe296f4a32",
+    "status": "published",
+    "updatedAt": "2026-11-25T22:54:09.731048+00:00",
+    "verificationMode": "mock",
+    "verificationOutcomeUsed": "verified",
+    "verificationStatus": "verified"
+  },
+  "formInteraction": "REST completion of actual Camunda user tasks"
+}
