@@ -1,0 +1,118 @@
+{
+  "components": [
+    {
+      "type": "text",
+      "id": "S3_FollowupTitle",
+      "text": "## Verification follow-up",
+      "layout": {
+        "row": "row_0",
+        "columns": null
+      }
+    },
+    {
+      "type": "text",
+      "id": "S3_FollowupHelp",
+      "text": "Choose a retry or close this request. A retry runs the verification task again before publication. Provider outcomes below are explicit demonstration fixtures.",
+      "layout": {
+        "row": "row_1",
+        "columns": null
+      }
+    },
+    {
+      "type": "textfield",
+      "id": "S3_FollowupProduct",
+      "key": "productId",
+      "label": "Product request",
+      "readonly": true,
+      "layout": {
+        "row": "row_2",
+        "columns": null
+      }
+    },
+    {
+      "type": "select",
+      "id": "S3_FollowupDecision",
+      "key": "followUpDecision",
+      "label": "Follow-up action",
+      "values": [
+        {
+          "label": "Retry verification",
+          "value": "retry"
+        },
+        {
+          "label": "Close without publication",
+          "value": "cancel"
+        }
+      ],
+      "validate": {
+        "required": true
+      },
+      "layout": {
+        "row": "row_3",
+        "columns": null
+      }
+    },
+    {
+      "type": "select",
+      "id": "S3_FollowupOutcome",
+      "key": "verificationOutcome",
+      "label": "Simulated provider outcome",
+      "values": [
+        {
+          "label": "Verified",
+          "value": "verified"
+        },
+        {
+          "label": "Invalid certificate",
+          "value": "invalid"
+        },
+        {
+          "label": "Service unavailable",
+          "value": "unavailable"
+        }
+      ],
+      "validate": {
+        "required": true
+      },
+      "conditional": {
+        "hide": "= followUpDecision != \"retry\""
+      },
+      "layout": {
+        "row": "row_4",
+        "columns": null
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "S3_FollowupNotes",
+      "key": "followUpNotes",
+      "label": "Review notes",
+      "validate": {
+        "required": true
+      },
+      "layout": {
+        "row": "row_5",
+        "columns": null
+      }
+    },
+    {
+      "type": "button",
+      "id": "S3_FollowupSubmit",
+      "label": "Submit follow-up",
+      "action": "submit",
+      "layout": {
+        "row": "row_6",
+        "columns": null
+      }
+    }
+  ],
+  "type": "default",
+  "id": "f1-verification-follow-up-s3",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Group 26 forms",
+    "version": "3.1"
+  },
+  "schemaVersion": 19
+}
