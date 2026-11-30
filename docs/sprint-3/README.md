@@ -1,4 +1,4 @@
-# Sprint 3 — week one technical baseline
+# Sprint 3 — technical baseline
 
 This iteration extends product listing and inventory management. Sprint 2 models, code and dated evidence remain unchanged. Use the resources under `models/sprint3/` and the `sprint3_runtime` package for this iteration.
 
@@ -58,7 +58,7 @@ The separate [Tasklist walkthrough](evidence/tasklist-manual.json) used the actu
 
 ## Cloud models
 
-The [Sprint 3 week-one folder](https://hub.camunda.io/workspaces/6cff561b-29d5-4c4a-9bc7-dc15b15e3de3/projects/82f487f8-5865-49bb-8455-733bf3af2b7c/folders/86263f2b-fd25-4bcb-8c99-a69f94431008) contains both diagrams and four Forms. [F1](https://hub.camunda.io/diagrams/f736c0da-54fd-4605-9364-578acc0b2c96--f1-sprint3) and [F2](https://hub.camunda.io/diagrams/334bc78a-0daf-487c-8aa5-cc8d9fd39aad--f2-sprint3) each showed Problems 0 in the cloud modeling check. Cloud import is separate from the local engine deployment recorded above. The superseded initial F1 import is retained in the separate Import history folder.
+The [Sprint 3 - BPMN and Forms](https://hub.camunda.io/workspaces/6cff561b-29d5-4c4a-9bc7-dc15b15e3de3/projects/82f487f8-5865-49bb-8455-733bf3af2b7c/folders/86263f2b-fd25-4bcb-8c99-a69f94431008) contains both diagrams and four Forms. [F1](https://hub.camunda.io/diagrams/f736c0da-54fd-4605-9364-578acc0b2c96--f1-sprint3) and [F2](https://hub.camunda.io/diagrams/334bc78a-0daf-487c-8aa5-cc8d9fd39aad--f2-sprint3) each showed Problems 0 in the cloud modeling check. Cloud import is separate from the local engine deployment recorded above. The superseded initial F1 import is retained in the separate Import history folder.
 
 ## Reproducibility and retained limits
 

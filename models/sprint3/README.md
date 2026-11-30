@@ -1,4 +1,4 @@
-# Sprint 3 week-one process models
+# Sprint 3 process models
 
 | Resource | Purpose |
 |---|---|

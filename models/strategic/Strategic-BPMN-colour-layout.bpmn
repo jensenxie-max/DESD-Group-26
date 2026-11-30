@@ -22,8 +22,7 @@
     <bpmn:messageFlow id="Msg_Content" name="Offers, guidance and sustainability information" sourceRef="SubProcess_CommunityInformation" targetRef="Participant_Customers" />
     <bpmn:textAnnotation id="Note_Title">
       <bpmn:text>Enterprise strategic BPMN
-Bristol Regional Food Network
-Marketplace activities and responsibilities</bpmn:text>
+Bristol Regional Food Network</bpmn:text>
     </bpmn:textAnnotation>
     <bpmn:textAnnotation id="Note_Scope">
       <bpmn:text>C1 is one shared store. F1 publishes listings, F2 synchronises availability and checkout reads the current data.

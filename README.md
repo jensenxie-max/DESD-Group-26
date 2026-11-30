@@ -101,7 +101,7 @@ These earlier files were preparation and Form Preview evidence. They do not prov
 - Robust failure recovery and wider integration testing.
 - Food-category rules and unit policies agreed by the group.
 
-## Sprint 3 — week one
+## Sprint 3 - BPMN and Forms
 
 Use [the Sprint 3 technical baseline](docs/sprint-3/README.md) and [new executable models](models/sprint3/README.md). This iteration adds verification follow-up recovery/cancellation, safe stock-context rejection, explicit message-delivery observations and a controlled worker-process interruption test. Sprint 2 resources and dated evidence remain unchanged. Start the manual walkthrough with [Run-Sprint3.cmd](Run-Sprint3.cmd). Current checks and real-engine records are under [Sprint 3 evidence](docs/sprint-3/evidence/engine-validation.json).
 
