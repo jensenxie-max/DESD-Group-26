@@ -1,4 +1,4 @@
-SPRINT 3 WEEK 1 RUNTIME
+SPRINT 3 RUNTIME
 
 Run from the repository root using Python 3.10+:
 

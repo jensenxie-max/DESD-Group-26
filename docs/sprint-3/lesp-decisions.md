@@ -1,4 +1,4 @@
-# Week-one LESP design decisions
+# Sprint 3 LESP design decisions
 
 This register links issues to the current prototype. It records design decisions and limits; it is not a certification of legal compliance or a record of user research.
 

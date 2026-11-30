@@ -1,4 +1,4 @@
-# Week-one implementation traceability
+# Sprint 3 implementation traceability
 
 The selected F1/F2 scope and R1–R10 requirement references remain those used in Sprint 2. The rows below extend the existing analysis to the new implementation and executable checks. New process IDs use `_S3`; node IDs are retained where the behaviour is unchanged.
 

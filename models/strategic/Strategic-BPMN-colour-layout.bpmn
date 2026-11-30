@@ -207,7 +207,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
       <bpmn:documentation>Weekly settlement includes settlement instruction, producer balances, statements and the audit trail.</bpmn:documentation>
       <bpmn:incoming>Finance_Flow_1</bpmn:incoming>
       <bpmn:outgoing>Finance_Flow_End</bpmn:outgoing>
-      <bpmn:startEvent id="SubProcess_SettleAndAudit_Start">
+      <bpmn:startEvent id="SubProcess_SettleAndAudit_Start" name="Settlement work starts">
         <bpmn:outgoing>SubProcess_SettleAndAudit_Entry</bpmn:outgoing>
       </bpmn:startEvent>
       <bpmn:task id="Task_Settle" name="Settle producer balances">
@@ -219,7 +219,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
         <bpmn:incoming>Finance_Flow_2</bpmn:incoming>
         <bpmn:outgoing>SubProcess_SettleAndAudit_Exit</bpmn:outgoing>
       </bpmn:task>
-      <bpmn:endEvent id="SubProcess_SettleAndAudit_End">
+      <bpmn:endEvent id="SubProcess_SettleAndAudit_End" name="Settlement and audit complete">
         <bpmn:incoming>SubProcess_SettleAndAudit_Exit</bpmn:incoming>
       </bpmn:endEvent>
       <bpmn:sequenceFlow id="SubProcess_SettleAndAudit_Entry" sourceRef="SubProcess_SettleAndAudit_Start" targetRef="Task_Settle" />
@@ -230,7 +230,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
       <bpmn:documentation>Investigate the concern and coordinate a risk-appropriate response. Suspend sale, notify affected customers and follow up where appropriate.</bpmn:documentation>
       <bpmn:incoming>Quality_Flow_1</bpmn:incoming>
       <bpmn:outgoing>Quality_Flow_3</bpmn:outgoing>
-      <bpmn:startEvent id="SubProcess_QualityResponse_Start">
+      <bpmn:startEvent id="SubProcess_QualityResponse_Start" name="Quality investigation starts">
         <bpmn:outgoing>SubProcess_QualityResponse_Entry</bpmn:outgoing>
       </bpmn:startEvent>
       <bpmn:task id="Task_Investigate" name="Investigate risk and decide response">
@@ -242,7 +242,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
         <bpmn:incoming>Quality_Flow_2</bpmn:incoming>
         <bpmn:outgoing>SubProcess_QualityResponse_Exit</bpmn:outgoing>
       </bpmn:task>
-      <bpmn:endEvent id="SubProcess_QualityResponse_End">
+      <bpmn:endEvent id="SubProcess_QualityResponse_End" name="Quality response complete">
         <bpmn:incoming>SubProcess_QualityResponse_Exit</bpmn:incoming>
       </bpmn:endEvent>
       <bpmn:sequenceFlow id="SubProcess_QualityResponse_Entry" sourceRef="SubProcess_QualityResponse_Start" targetRef="Task_Investigate" />
@@ -253,7 +253,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
       <bpmn:documentation>Share guidance and offers, and report postcode-based food miles and sustainability.</bpmn:documentation>
       <bpmn:incoming>Community_Flow_1</bpmn:incoming>
       <bpmn:outgoing>Community_Flow_End</bpmn:outgoing>
-      <bpmn:startEvent id="SubProcess_CommunityInformation_Start">
+      <bpmn:startEvent id="SubProcess_CommunityInformation_Start" name="Community communications start">
         <bpmn:outgoing>SubProcess_CommunityInformation_Entry</bpmn:outgoing>
       </bpmn:startEvent>
       <bpmn:task id="Task_Content" name="Share recipes, storage advice and farm stories">
@@ -265,7 +265,7 @@ Tutor agreement on candidate scope: PENDING.</bpmn:text>
         <bpmn:incoming>Community_Flow_2</bpmn:incoming>
         <bpmn:outgoing>SubProcess_CommunityInformation_Exit</bpmn:outgoing>
       </bpmn:task>
-      <bpmn:endEvent id="SubProcess_CommunityInformation_End">
+      <bpmn:endEvent id="SubProcess_CommunityInformation_End" name="Community information shared">
         <bpmn:incoming>SubProcess_CommunityInformation_Exit</bpmn:incoming>
       </bpmn:endEvent>
       <bpmn:sequenceFlow id="SubProcess_CommunityInformation_Entry" sourceRef="SubProcess_CommunityInformation_Start" targetRef="Task_Content" />

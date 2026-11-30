@@ -35,9 +35,9 @@ The planned working pairs are Jiaqi Xie with Jilong Cheng, and Yunze Yu with Hao
 
 ## Project Links
 
-- [Camunda strategic BPMN](https://hub.camunda.io/diagrams/0e4d3877-3211-460d-b58e-656a9d09e7f3--strategic-bpmn-bristol-food-network)
+- [Current strategic BPMN in Camunda](https://hub.camunda.io/diagrams/0e4d3877-3211-460d-b58e-656a9d09e7f3--strategic-bpmn-bristol-food-network)
 - [Camunda project README](https://hub.camunda.io/readmes/1e2f8e97-d53d-43ec-af65-957c8362ca3e--readme/)
-- [BPMN source](models/strategic/Strategic-BPMN.bpmn) and [full-resolution diagram](models/strategic/Strategic-BPMN.png)
+- [Current BPMN source](models/strategic/Strategic-BPMN-colour-layout.bpmn), [PNG preview](models/strategic/Strategic-BPMN-colour-layout.png) and [SVG](models/strategic/Strategic-BPMN-colour-layout.svg)
 - [Repository issues](https://github.com/jensenxie-max/DESD-Group-26/issues) and [Sprint 1 project board](https://github.com/users/jensenxie-max/projects/2) (public access verified on 29 October 2026)
 
 Camunda and GitHub are maintained separately. After model changes, export the BPMN source and readable diagram to `models/strategic/` and commit the corresponding documentation.
@@ -65,14 +65,14 @@ The strategic model has one canonical repository location: `models/strategic/`. 
 ## Current Progress
 
 - Git repository and existing requirements workbook retained.
-- Current strategic BPMN baseline exported from Camunda and stored under `models/strategic/`.
-- Six business responsibility lanes, four external participants, 18 high-level tasks and F1/F2 candidate scope prepared.
+- The Sprint 1 strategic BPMN baseline exported from Camunda is retained under `models/strategic/`, alongside the current colour revision.
+- The Sprint 1 baseline contains six business responsibility lanes, four external participants, 18 high-level tasks and the F1/F2 candidate scope.
 - Camunda Design reported **Problems 0** for the saved strategic baseline on 28 October 2026. This does not certify business approval or executable readiness.
 - Scope, source traceability, a 12-item prioritised backlog and Sprint 1 plan are available in [`docs/sprint-1/README.md`](docs/sprint-1/README.md).
 - Model review (#5) is marked complete in GitHub. The scope-approval record in #4 is inconsistent and still needs the actual decision recorded. The group-provided Sprint 1 contribution matrix is available in `docs/sprint-1/`.
 - The [Sprint 1 board](https://github.com/users/jensenxie-max/projects/2) opens without signing in. Repository and board public access were verified on 29 October 2026.
 - Video recording is complete according to the group. Blackboard upload has not yet been confirmed.
-- F1/F2 operational drafts now exist in Camunda; the saved 11 November exports remain non-executable. The strategic model in `models/strategic/` is still the Sprint 1 repository baseline.
+- F1/F2 operational drafts now exist in Camunda; the saved 11 November exports remain non-executable. The Sprint 1 strategic baseline remains available alongside the current colour revision in `models/strategic/`.
 
 ### Sprint 2 implementation on 18 November 2026
 
