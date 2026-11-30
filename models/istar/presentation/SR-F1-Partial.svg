@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1240" viewBox="0 0 1920 1240" role="img" aria-label="Partial SR presentation view for 01 Catalogue / F1">
+  <title>Strategic Rationale | F1 product validation and publishing</title>
+  <desc>Partial view of the retained enterprise rationale. Original node IDs, shapes and internal relationships are preserved. The canonical enterprise model and original SVG files are unchanged.</desc>
+  <rect x="0" y="0" width="1920" height="1240" fill="#fff" stroke="none" />
+  <text x="44" y="55" font-family="Arial, sans-serif" font-size="34" fill="#172a40" font-weight="bold">Strategic Rationale | F1 product validation and publishing</text>
+  <text x="44" y="95" font-family="Arial, sans-serif" font-size="22" fill="#42556b">Partial view of the retained enterprise rationale. Original node IDs, shapes and internal relationships are preserved.</text>
+  <text x="44" y="132" font-family="Arial, sans-serif" font-size="20" fill="#66758a">Source baseline: Sprint 2 - Draft for group review - 17 November 2026</text>
+  <defs>
+    <marker id="dependency" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M5,2 L5,16 C18,16 18,2 5,2" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L12,7 L1,13 Z" fill="#52667d" />
+    </marker>
+    <marker id="and" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M12,1 V15" stroke="#52667d" stroke-width="3" />
+    </marker>
+    <marker id="neededBy" markerWidth="16" markerHeight="16" refX="10" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="9" cy="8" r="5" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+  </defs>
+  <rect x="40" y="176" width="1250" height="940" fill="#f8fafc" stroke="#8b9bad" rx="22" stroke-dasharray="10 7" />
+  <text x="64" y="212" font-family="Arial, sans-serif" font-size="22" fill="#172a40" font-weight="bold">Actor: Bristol Regional Food Network / Marketplace</text>
+  <text x="64" y="244" font-family="Arial, sans-serif" font-size="21" fill="#42556b">01 Catalogue / F1 - partial actor view</text>
+  <svg x="60" y="270" width="1205" height="810" viewBox="1350 535 1180 880" preserveAspectRatio="xMidYMin meet" overflow="hidden">
+    <g data-source-id="L001">
+      <path id="L001" d="M 1577.5,765 L 1577.5,702 L 1940.0,702 L 1940.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="1953.0" y="672" width="46" height="23" fill="white" />
+      <text x="1976.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L002">
+      <path id="L002" d="M 1942.5,765 L 1942.5,702 L 1940.0,702 L 1940.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="1953.0" y="672" width="46" height="23" fill="white" />
+      <text x="1976.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L003">
+      <path id="L003" d="M 2307.5,765 L 2307.5,702 L 1940.0,702 L 1940.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="1953.0" y="672" width="46" height="23" fill="white" />
+      <text x="1976.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L004">
+      <path id="L004" d="M 1770,1324.0 L 1392,1324.0 L 1392,817.5 L 1420,817.5" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#neededBy)" />
+      <rect x="1399.0" y="1133" width="106" height="23" fill="white" />
+      <text x="1452" y="1150" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">needed-by</text>
+    </g>
+    <g data-source-id="L005">
+      <path id="L005" d="M 1577.5,870 L 1685.0,1105" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="1603.25" y="970.5" width="56" height="23" fill="white" />
+      <text x="1631.25" y="987.5" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="L006">
+      <path id="L006" d="M 2097.5,1005 L 1685.0,1105" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="1863.25" y="1038.0" width="56" height="23" fill="white" />
+      <text x="1891.25" y="1055.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="L007">
+      <path id="L007" d="M 2097.5,1005 L 2275.0,1105" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="2158.25" y="1038.0" width="56" height="23" fill="white" />
+      <text x="2186.25" y="1055.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">hurt</text>
+    </g>
+    <g data-source-id="L008">
+      <path id="L008" d="M 2307.5,870 L 2275.0,1105" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="2263.25" y="970.5" width="56" height="23" fill="white" />
+      <text x="2291.25" y="987.5" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="L057">
+      <path id="L057" d="M 1822.5,920 L 1822.5,895 L 1942.5,895 L 1942.5,870" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="1960.5" y="865" width="36" height="23" fill="white" />
+      <text x="1978.5" y="882" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">OR</text>
+    </g>
+    <g data-source-id="L058">
+      <path id="L058" d="M 2097.5,920 L 2097.5,895 L 1942.5,895 L 1942.5,870" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="1960.5" y="865" width="36" height="23" fill="white" />
+      <text x="1978.5" y="882" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">OR</text>
+    </g>
+    <g data-source-id="CAT_G">
+      <ellipse id="CAT_G" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="1940.0" cy="612.5" rx="180.0" ry="47.5" />
+      <text x="1940.0" y="619.43" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Validated listings published</text>
+      <text x="1767" y="557" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_G</text>
+    </g>
+    <g data-source-id="CAT_T1">
+      <polygon id="CAT_T1" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="1442,765 1713,765 1735,817.5 1713,870 1442,870 1420,817.5" />
+      <text x="1577.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Validate details and</text>
+      <text x="1577.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">request corrections</text>
+      <text x="1427" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_T1</text>
+    </g>
+    <g data-source-id="CAT_T2">
+      <polygon id="CAT_T2" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="1807,765 2078,765 2100,817.5 2078,870 1807,870 1785,817.5" />
+      <text x="1942.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Resolve certification</text>
+      <text x="1942.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">requirement</text>
+      <text x="1792" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_T2</text>
+    </g>
+    <g data-source-id="CAT_T3">
+      <polygon id="CAT_T3" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="2172,765 2443,765 2465,817.5 2443,870 2172,870 2150,817.5" />
+      <text x="2307.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Publish approved product</text>
+      <text x="2307.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">and notify producer</text>
+      <text x="2157" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_T3</text>
+    </g>
+    <g data-source-id="CAT_T_NO_CLAIM">
+      <polygon id="CAT_T_NO_CLAIM" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="1727,920 1918,920 1940,962.5 1918,1005 1727,1005 1705,962.5" />
+      <text x="1822.5" y="957.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Confirm no</text>
+      <text x="1822.5" y="981.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">organic claim</text>
+      <text x="1712" y="912" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_T_NO_CLAIM</text>
+    </g>
+    <g data-source-id="CAT_T_VERIFY">
+      <polygon id="CAT_T_VERIFY" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="2002,920 2193,920 2215,962.5 2193,1005 2002,1005 1980,962.5" />
+      <text x="2097.5" y="957.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Verify claimed</text>
+      <text x="2097.5" y="981.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">certificate</text>
+      <text x="1987" y="912" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_T_VERIFY</text>
+    </g>
+    <g data-source-id="CAT_Q1">
+      <path id="CAT_Q1" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M1548.1,1125.9 C1488.9,1112.6 1477.8,1173.4 1544.4,1179.1 C1551.8,1204.75 1644.3,1207.6 1670.2,1186.7 C1759.0,1209.5 1855.2,1199.05 1844.1,1174.35 C1899.6,1157.25 1884.8,1116.4 1821.9,1125.9 C1781.2,1098.35 1696.1,1101.2 1673.9,1118.3 C1618.4,1095.5 1548.1,1104.05 1548.1,1125.9 Z" />
+      <text x="1685.0" y="1147.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Trustworthy product</text>
+      <text x="1685.0" y="1171.82" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">information</text>
+      <text x="1507" y="1097" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_Q1</text>
+    </g>
+    <g data-source-id="CAT_Q2">
+      <path id="CAT_Q2" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M2138.1,1125.9 C2078.9,1112.6 2067.8,1173.4 2134.4,1179.1 C2141.8,1204.75 2234.3,1207.6 2260.2,1186.7 C2349.0,1209.5 2445.2,1199.05 2434.1,1174.35 C2489.6,1157.25 2474.8,1116.4 2411.9,1125.9 C2371.2,1098.35 2286.1,1101.2 2263.9,1118.3 C2208.4,1095.5 2138.1,1104.05 2138.1,1125.9 Z" />
+      <text x="2275.0" y="1159.43" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Short time to listing</text>
+      <text x="2097" y="1097" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_Q2</text>
+    </g>
+    <g data-source-id="CAT_R">
+      <rect id="CAT_R" fill="#fff" stroke="#546273" stroke-width="2.5" x="1770" y="1280" width="350" height="88" rx="0" />
+      <text x="1945.0" y="1330.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Submitted product details</text>
+      <text x="1777" y="1272" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">CAT_R</text>
+    </g>
+  </svg>
+  <rect x="1312" y="176" width="568" height="940" fill="#fff" stroke="#d6dde6" rx="16" />
+  <text x="1338" y="214" font-family="Arial, sans-serif" font-size="23" fill="#172a40" font-weight="bold">Actor-level dependencies</text>
+  <text x="1338" y="246" font-family="Arial, sans-serif" font-size="18" fill="#42556b">SD context; no internal task endpoint is implied.</text>
+  <text x="1355" y="294" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace depends on</text>
+  <text x="1355" y="323" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Producer</text>
+  <g transform="translate(725,92)" data-source-id="D01">
+    <rect id="D01" fill="#fff" stroke="#546273" stroke-width="2.5" x="630" y="280" width="340" height="88" rx="0" />
+    <text x="800.0" y="330.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Product details</text>
+    <text x="637" y="272" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D01</text>
+  </g>
+  <text x="1355" y="539" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Producer depends on</text>
+  <text x="1355" y="568" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace</text>
+  <g transform="translate(725,192)" data-source-id="D02">
+    <ellipse id="D02" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="800.0" cy="469.0" rx="170.0" ry="44.0" />
+    <text x="800.0" y="463.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Validated listing</text>
+    <text x="800.0" y="488.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">published</text>
+    <text x="637" y="417" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D02</text>
+  </g>
+  <text x="1355" y="784" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace depends on</text>
+  <text x="1355" y="813" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Certification verification service</text>
+  <g transform="translate(725,-868)" data-source-id="D13">
+    <rect id="D13" fill="#fff" stroke="#546273" stroke-width="2.5" x="630" y="1730" width="340" height="100" rx="0" />
+    <text x="800.0" y="1786.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Certification check result</text>
+    <text x="637" y="1722" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D13</text>
+  </g>
+  <text x="1355" y="1015" font-family="Arial, sans-serif" font-size="18" fill="#42556b">D13 applies when organic certification is claimed.</text>
+  <text x="1355" y="1044" font-family="Arial, sans-serif" font-size="18" fill="#42556b">Verification may be simulated in this prototype.</text>
+  <text x="44" y="1155" font-family="Arial, sans-serif" font-size="22" fill="#172a40" font-weight="bold">Trade-off: verification helps trustworthy information (CAT_Q1) and hurts short time to listing (CAT_Q2).</text>
+  <text x="44" y="1194" font-family="Arial, sans-serif" font-size="19" fill="#42556b">T-head = AND refinement; arrow = OR refinement; open circle = needed-by. Help/hurt are qualitative design judgements.</text>
+</svg>

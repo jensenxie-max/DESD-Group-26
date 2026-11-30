@@ -2,6 +2,19 @@
 
 This iteration extends product listing and inventory management. Sprint 2 models, code and dated evidence remain unchanged. Use the resources under `models/sprint3/` and the `sprint3_runtime` package for this iteration.
 
+## Revised diagrams
+
+| Diagram | Files |
+| --- | --- |
+| Strategic BPMN | [Editable BPMN](../../models/strategic/Strategic-BPMN-colour-layout.bpmn) · [PNG](../../models/strategic/Strategic-BPMN-colour-layout.png) · [SVG](../../models/strategic/Strategic-BPMN-colour-layout.svg) |
+| F1 product listing | [Editable BPMN](../../models/sprint3/presentation/F1-Sprint3-layout.bpmn) · [PNG](../../models/sprint3/presentation/F1-Sprint3-layout.png) · [SVG](../../models/sprint3/presentation/F1-Sprint3-layout.svg) |
+| F2 inventory and availability | [Editable BPMN](../../models/sprint3/presentation/F2-Sprint3-layout.bpmn) · [PNG](../../models/sprint3/presentation/F2-Sprint3-layout.png) · [SVG](../../models/sprint3/presentation/F2-Sprint3-layout.svg) |
+| i* SD with F1/F2 highlighted | [PNG](../../models/istar/presentation/SD-F1-F2-Focus.png) · [SVG](../../models/istar/presentation/SD-F1-F2-Focus.svg) |
+| i* SR for F1 | [PNG](../../models/istar/presentation/SR-F1-Partial.png) · [SVG](../../models/istar/presentation/SR-F1-Partial.svg) |
+| i* SR for F2 | [PNG](../../models/istar/presentation/SR-F2-Partial.png) · [SVG](../../models/istar/presentation/SR-F2-Partial.svg) |
+
+The strategic revision highlights the order path and keeps weekly settlement and quality response independently triggered. It preserves the earlier [strategic baseline](../../models/strategic/README.md) as a reference. The F1/F2 BPMN copies change diagram layout only. Run the demonstrations with the resources in the [execution manifest](../../models/sprint3/execution-manifest.json). The SR extracts complement the [complete i* model](../../models/istar/README.md).
+
 ## Start and demonstrate
 
 Python 3.10+ and the configured Camunda Run 8.10.9 installation are required. Double-click `Run-Sprint3.cmd` on the configured Windows computer. It deploys both processes and all four Forms, starts the worker and waits for actual Tasklist input. Login to local Tasklist with the configured demo account. Complete product submission, then change the new stock task from 10 to 6. Inspect completed instances in Operate and `work/sprint3-manual-latest.json`.

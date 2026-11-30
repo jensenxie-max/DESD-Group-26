@@ -1,0 +1,318 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="1690" viewBox="0 0 2500 1690" role="img" aria-labelledby="title desc">
+<title id="title">F2 Stock and seasonal availability</title>
+<desc id="desc">Complete F2 layout preview with producer and marketplace pools, three update sources, shared commitment, results and exception branches.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#354354"/></marker><marker id="ma" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1 L11,5 L1,9" fill="none" stroke="#225e92" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:Segoe UI,Arial,sans-serif}.task{font-weight:600}.section{letter-spacing:1.35px;font-weight:700}</style>
+<rect width="2500" height="1690" fill="#f6f8fa"/>
+<text x="44" y="46" text-anchor="start" fill="#243348" font-size="29" class="task">F2  Stock and seasonal availability</text>
+<text x="44" y="75" text-anchor="start" fill="#225e92" font-size="14" class="section">SPRINT 3  /  COMPLETE LAYOUT PREVIEW</text>
+<path d="M1890,53 L1940,53" fill="none" stroke="#354354" stroke-width="1.9" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="1950" y="58" text-anchor="start" fill="#243348" font-size="14" class="">Sequence flow</text>
+<path d="M2180,53 L2230,53" fill="none" stroke="#225e92" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#ma)"/>
+<text x="2240" y="58" text-anchor="start" fill="#243348" font-size="14" class="">Message flow</text>
+<rect x="42" y="113" width="2414" height="265" rx="8" fill="#fff" stroke="#aebbc8" stroke-width="1.6"/>
+<rect x="43" y="114" width="35" height="263" rx="6" fill="#eaf1f7" stroke="none" stroke-width="1"/>
+<path d="M78,113 L78,378" fill="none" stroke="#aebbc8" stroke-width="1.25" stroke-linejoin="round" />
+<text transform="translate(66,245.5) rotate(-90)" text-anchor="middle" fill="#225e92" font-size="14" class="section">PRODUCERS</text>
+<rect x="42" y="495" width="2414" height="1115" rx="8" fill="#fff" stroke="#aebbc8" stroke-width="1.6"/>
+<rect x="43" y="496" width="35" height="1113" rx="6" fill="#eaf1f7" stroke="none" stroke-width="1"/>
+<path d="M78,495 L78,1610" fill="none" stroke="#aebbc8" stroke-width="1.25" stroke-linejoin="round" />
+<text transform="translate(66,1052.5) rotate(-90)" text-anchor="middle" fill="#225e92" font-size="14" class="section">BRISTOL REGIONAL FOOD NETWORK / MARKETPLACE</text>
+<text x="101" y="144" text-anchor="start" fill="#225e92" font-size="15" class="task">Producer</text>
+<text x="101" y="523" text-anchor="start" fill="#225e92" font-size="15" class="task">Inventory and availability</text>
+<text x="120" y="364" text-anchor="start" fill="#62758b" font-size="12" class="section">REQUEST AND EDIT</text>
+<text x="1780" y="364" text-anchor="start" fill="#62758b" font-size="12" class="section">RECEIVE OUTCOME</text>
+<text x="114" y="480" text-anchor="start" fill="#62758b" font-size="11" class="section">CROSS-POOL MESSAGES</text>
+<rect x="797" y="661" width="802" height="117" rx="7" fill="#f2f7fb" stroke="none" stroke-width="1"/>
+<text x="814" y="681" text-anchor="start" fill="#225e92" font-size="12" class="section">1  PRODUCER UPDATE</text>
+<rect x="797" y="831" width="802" height="117" rx="7" fill="#f2f7fb" stroke="none" stroke-width="1"/>
+<text x="814" y="851" text-anchor="start" fill="#225e92" font-size="12" class="section">2  CONFIRMED ORDER</text>
+<rect x="797" y="1096" width="802" height="117" rx="7" fill="#f2f7fb" stroke="none" stroke-width="1"/>
+<text x="814" y="1116" text-anchor="start" fill="#225e92" font-size="12" class="section">3  SEASONAL RECHECK</text>
+<rect x="1620" y="619" width="786" height="58" rx="6" fill="#eaf1f8" stroke="none" stroke-width="1"/>
+<text x="1641" y="654" text-anchor="start" fill="#225e92" font-size="15" class="section">SHARED AVAILABILITY, COMMIT AND SYNCHRONISATION</text>
+<text x="115" y="825" text-anchor="start" fill="#62758b" font-size="13" class="section">REQUEST AND CONTEXT</text>
+<text x="1359" y="1230" text-anchor="start" fill="#527066" font-size="12" class="section">SUCCESS OUTCOME</text>
+<text x="1359" y="1432" text-anchor="start" fill="#9a4d25" font-size="12" class="section">COMMIT FAILURE OUTCOME</text>
+<path d="M1358,1401 L2401,1401" fill="none" stroke="#dfe6ec" stroke-width="1" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<path d="M2078,1520 L1981,1520" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1711,1198 L1585,1198 L1585,1254" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2078,1275 L1981,1275" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2350,1296 L2350,1520 L2222,1520" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2329,1275 L2222,1275" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2350,1149 L2350,1254" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2371,900 L2432,900 L2432,1053 L2350,1053 L2350,1081" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2262,1000 L2278,1000 L2278,959 L2350,959 L2350,921" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2262,804 L2350,804 L2350,879" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2010,921 L2010,1000 L2118,1000" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M2010,879 L2010,804 L2118,804" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1902,900 L1989,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1685,900 L1758,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M942,1165 L1664,1165 L1664,921" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1122,1033 L1213,1033" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1302,900 L1643,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1050,921 L1050,999" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1071,900 L1158,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M942,900 L1029,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1452,585 L1533,585" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1609,730 L1664,730 L1664,879" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1380,709 L1380,619" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1401,730 L1465,730" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1287,730 L1359,730" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M686,921 L686,1165 L798,1165" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M707,900 L798,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M686,879 L686,730 L798,730" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1062,730 L1143,730" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M398,900 L481,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M176,900 L254,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M942,730 L1028,730" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1960,1254 L1960,1198 L1855,1198" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1960,1296 L1960,1352 L1855,1352" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1711,1352 L1585,1352 L1585,1296" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1564,1275 L1417,1275" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1960,1499 L1960,1445 L1855,1445" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1960,1541 L1960,1575 L1585,1575 L1585,1541" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1711,1445 L1585,1445 L1585,1499" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1564,1520 L1417,1520" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M523,900 L665,900" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M502,879 L502,672" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M574,638 L661,638" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M177,210 L270,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M414,210 L538,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M754,210 L858,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1002,210 L1058,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1202,210 L1768,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M1912,210 L2228,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M572,210 L712,210" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M733,231 L733,296" fill="none" stroke="#354354" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M342,244 L342,408 L115,408 L115,900 L142,900" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="342" cy="244" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M870,696 L870,422 L544,422 L544,222.96" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="870" cy="696" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M1130,244 L1130,454 L1045,454 L1045,713" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="1130" cy="244" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M1783,1164 L1783,1152 L1736,1152 L1736,424 L1840,424 L1840,244" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="1783" cy="1164" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M1380,551 L1380,395 L1827,395 L1827,244" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="1380" cy="551" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M1783,1411 L1783,1404 L1698,1404 L1698,450 L1853,450 L1853,244" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="1783" cy="1411" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<path d="M502,604 L502,397 L567,397 L567,222.04" fill="none" stroke="#225e92" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#ma)"/>
+<circle cx="502" cy="604" r="3.1" fill="white" stroke="#225e92" stroke-width="1.4"/>
+<text x="2338" y="1410" text-anchor="end" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No / conflict</text>
+<text x="2271" y="1262" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="2065" y="989" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No</text>
+<text x="2065" y="793" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="1065" y="975" text-anchor="start" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No / already applied</text>
+<text x="1129" y="888" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="1395" y="657" text-anchor="start" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No</text>
+<text x="1441" y="718" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="742" y="1153" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Seasonal recheck</text>
+<text x="741" y="887" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Confirmed order</text>
+<text x="742" y="718" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Producer update</text>
+<text x="1948" y="1187" text-anchor="end" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="1948" y="1340" text-anchor="end" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No: order / season</text>
+<text x="1948" y="1434" text-anchor="end" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="1765" y="1565" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No: order / season</text>
+<text x="592" y="888" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="516" y="754" text-anchor="start" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No</text>
+<text x="807" y="196" text-anchor="middle" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Yes</text>
+<text x="757" y="275" text-anchor="start" fill="#354354" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">No</text>
+<text x="222" y="397" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Stock / dates update request</text>
+<text x="797" y="413" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Current stock, dates and version</text>
+<text x="1084" y="444" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Proposed values + expected version</text>
+<text x="1785" y="413" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Committed producer result</text>
+<text x="1576" y="384" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Correction required; new request to resubmit</text>
+<text x="1784" y="440" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Follow-up required; update not confirmed</text>
+<text x="526" y="386" text-anchor="middle" fill="#225e92" font-size="12" class="" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Rejected context; no product data</text>
+<circle cx="160" cy="210" r="17.0" fill="#fff" stroke="#354354" stroke-width="1.55"/>
+<text x="160" y="238.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Stock / dates need</text>
+<text x="160" y="253.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">updating</text>
+<rect x="270" y="176" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="342" y="208.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Request current stock</text>
+<text x="342" y="225.5" text-anchor="middle" fill="#243348" font-size="14" class="task">and dates</text>
+<rect x="281" y="184" width="12" height="8" rx="1" fill="#225e92" stroke="#225e92" stroke-width="1.1"/>
+<path d="M281,184 L287,188 L293,184" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<circle cx="555" cy="210" r="17.0" fill="#fff" stroke="#354354" stroke-width="1.55"/>
+<circle cx="555" cy="210" r="13.5" fill="none" stroke="#354354" stroke-width="1.1"/>
+<rect x="547" y="205" width="16" height="11" rx="1" fill="none" stroke="#354354" stroke-width="1.1"/>
+<path d="M547,205 L555,211 L563,205" fill="none" stroke="#354354" stroke-width="1.05" stroke-linejoin="round" />
+<text x="555" y="238.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Current product context</text>
+<text x="555" y="253.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">received</text>
+<path d="M733,189 L754,210 L733,231 L712,210 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M727,204 L739,216" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M739,204 L727,216" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="733" y="160" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Context accepted?</text>
+<rect x="858" y="176" width="144" height="68" rx="8" fill="#eaf4ff" stroke="#225e92" stroke-width="1.65"/>
+<text x="930" y="208.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Enter stock and sale</text>
+<text x="930" y="225.5" text-anchor="middle" fill="#243348" font-size="14" class="task">dates</text>
+<circle cx="875.0" cy="186.0" r="3" fill="none" stroke="#225e92" stroke-width="1.2"/>
+<path d="M870,195 L870,191 L880,191 L880,195" fill="none" stroke="#225e92" stroke-width="1.2" stroke-linejoin="round" />
+<rect x="1058" y="176" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1130" y="208.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Submit stock and sale</text>
+<text x="1130" y="225.5" text-anchor="middle" fill="#243348" font-size="14" class="task">dates</text>
+<rect x="1069" y="184" width="12" height="8" rx="1" fill="#225e92" stroke="#225e92" stroke-width="1.1"/>
+<path d="M1069,184 L1075,188 L1081,184" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<rect x="1768" y="176" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1840" y="208.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Receive update</text>
+<text x="1840" y="225.5" text-anchor="middle" fill="#243348" font-size="14" class="task">outcome</text>
+<rect x="1779" y="184" width="12" height="8" rx="1" fill="none" stroke="#225e92" stroke-width="1.1"/>
+<path d="M1779,184 L1785,188 L1791,184" fill="none" stroke="#225e92" stroke-width="1.1" stroke-linejoin="round" />
+<circle cx="2245" cy="210" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="2245" y="238.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Request outcome</text>
+<text x="2245" y="253.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">received</text>
+<circle cx="733" cy="313" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="733" y="341.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Request rejected; no</text>
+<text x="733" y="356.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">stock change</text>
+<circle cx="159" cy="900" r="17.0" fill="#fff" stroke="#354354" stroke-width="1.55"/>
+<rect x="151" y="895" width="16" height="11" rx="1" fill="none" stroke="#354354" stroke-width="1.1"/>
+<path d="M151,895 L159,901 L167,895" fill="none" stroke="#354354" stroke-width="1.05" stroke-linejoin="round" />
+<text x="159" y="936" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Update received</text>
+<rect x="254" y="866" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="326" y="898.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Read product and</text>
+<text x="326" y="915.5" text-anchor="middle" fill="#243348" font-size="14" class="task">current stock</text>
+<circle cx="271.0" cy="878.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="271.0" cy="878.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M502,879 L523,900 L502,921 L481,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M496,894 L508,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M508,894 L496,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="502" y="939.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Product context</text>
+<text x="502" y="954.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">available?</text>
+<path d="M686,879 L707,900 L686,921 L665,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M680,894 L692,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M692,894 L680,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="686" y="947" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Update source?</text>
+<rect x="430" y="604" width="144" height="68" rx="8" fill="#fff6ed" stroke="#9a4d25" stroke-width="1.65"/>
+<text x="502" y="636.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Return rejected</text>
+<text x="502" y="653.5" text-anchor="middle" fill="#243348" font-size="14" class="task">context request</text>
+<rect x="441" y="612" width="12" height="8" rx="1" fill="#9a4d25" stroke="#9a4d25" stroke-width="1.1"/>
+<path d="M441,612 L447,616 L453,612" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<circle cx="678" cy="638" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="678" y="666.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Context request</text>
+<text x="678" y="681.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">rejected</text>
+<rect x="798" y="696" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="870" y="728.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Send current stock</text>
+<text x="870" y="745.5" text-anchor="middle" fill="#243348" font-size="14" class="task">and dates</text>
+<rect x="809" y="704" width="12" height="8" rx="1" fill="#225e92" stroke="#225e92" stroke-width="1.1"/>
+<path d="M809,704 L815,708 L821,704" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<circle cx="1045" cy="730" r="17.0" fill="#fff" stroke="#354354" stroke-width="1.55"/>
+<circle cx="1045" cy="730" r="13.5" fill="none" stroke="#354354" stroke-width="1.1"/>
+<rect x="1037" y="725" width="16" height="11" rx="1" fill="none" stroke="#354354" stroke-width="1.1"/>
+<path d="M1037,725 L1045,731 L1053,725" fill="none" stroke="#354354" stroke-width="1.05" stroke-linejoin="round" />
+<text x="1045" y="758.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Stock / date changes</text>
+<text x="1045" y="773.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">received</text>
+<rect x="1143" y="696" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1215" y="728.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Validate producer</text>
+<text x="1215" y="745.5" text-anchor="middle" fill="#243348" font-size="14" class="task">quantity / dates</text>
+<circle cx="1160.0" cy="708.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="1160.0" cy="708.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1380,709 L1401,730 L1380,751 L1359,730 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1374,724 L1386,736" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1386,724 L1374,736" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="1380" y="771" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Producer input valid?</text>
+<rect x="1465" y="696" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1537" y="728.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Prepare producer</text>
+<text x="1537" y="745.5" text-anchor="middle" fill="#243348" font-size="14" class="task">stock / date change</text>
+<circle cx="1482.0" cy="708.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="1482.0" cy="708.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<rect x="1308" y="551" width="144" height="68" rx="8" fill="#fff6ed" stroke="#9a4d25" stroke-width="1.65"/>
+<text x="1380" y="583.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Request corrected</text>
+<text x="1380" y="600.5" text-anchor="middle" fill="#243348" font-size="14" class="task">stock / dates</text>
+<rect x="1319" y="559" width="12" height="8" rx="1" fill="#9a4d25" stroke="#9a4d25" stroke-width="1.1"/>
+<path d="M1319,559 L1325,563 L1331,559" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<circle cx="1550" cy="585" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="1550" y="621" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Correction requested</text>
+<rect x="798" y="866" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="870" y="898.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Check confirmed order</text>
+<text x="870" y="915.5" text-anchor="middle" fill="#243348" font-size="14" class="task">change</text>
+<circle cx="815.0" cy="878.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="815.0" cy="878.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1050,879 L1071,900 L1050,921 L1029,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1044,894 L1056,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1056,894 L1044,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="1050" y="842.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Order change</text>
+<text x="1050" y="857.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">applicable?</text>
+<rect x="1158" y="866" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1230" y="898.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Calculate remaining</text>
+<text x="1230" y="915.5" text-anchor="middle" fill="#243348" font-size="14" class="task">stock</text>
+<circle cx="1175.0" cy="878.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="1175.0" cy="878.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<rect x="978" y="999" width="144" height="68" rx="8" fill="#fff6ed" stroke="#9a4d25" stroke-width="1.65"/>
+<text x="1050" y="1031.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Record rejected /</text>
+<text x="1050" y="1048.5" text-anchor="middle" fill="#243348" font-size="14" class="task">duplicate change</text>
+<circle cx="995.0" cy="1011.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="995.0" cy="1011.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<circle cx="1230" cy="1033" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="1230" y="1061.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Order change not</text>
+<text x="1230" y="1076.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">applied</text>
+<rect x="798" y="1131" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="870" y="1163.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Keep stock; recheck</text>
+<text x="870" y="1180.5" text-anchor="middle" fill="#243348" font-size="14" class="task">sale dates</text>
+<circle cx="815.0" cy="1143.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="815.0" cy="1143.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1664,879 L1685,900 L1664,921 L1643,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1658,894 L1670,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1670,894 L1658,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<rect x="1758" y="866" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1830" y="898.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Assess publication,</text>
+<text x="1830" y="915.5" text-anchor="middle" fill="#243348" font-size="14" class="task">stock and dates</text>
+<circle cx="1775.0" cy="878.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="1775.0" cy="878.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M2010,879 L2031,900 L2010,921 L1989,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M2004,894 L2016,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M2016,894 L2004,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="2010" y="858" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Eligible for sale?</text>
+<rect x="2118" y="770" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="2190" y="802.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Prepare AVAILABLE</text>
+<text x="2190" y="819.5" text-anchor="middle" fill="#243348" font-size="14" class="task">status</text>
+<circle cx="2135.0" cy="782.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="2135.0" cy="782.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<rect x="2118" y="966" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="2190" y="998.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Prepare UNAVAILABLE</text>
+<text x="2190" y="1015.5" text-anchor="middle" fill="#243348" font-size="14" class="task">status</text>
+<circle cx="2135.0" cy="978.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="2135.0" cy="978.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M2350,879 L2371,900 L2350,921 L2329,900 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M2344,894 L2356,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M2356,894 L2344,906" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<rect x="2278" y="1081" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="2350" y="1113.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Commit stock and</text>
+<text x="2350" y="1130.5" text-anchor="middle" fill="#243348" font-size="14" class="task">status atomically</text>
+<circle cx="2295.0" cy="1093.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="2295.0" cy="1093.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M2350,1254 L2371,1275 L2350,1296 L2329,1275 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M2344,1269 L2356,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M2356,1269 L2344,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="2350" y="1321" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Commit confirmed?</text>
+<rect x="2078" y="1241" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="2150" y="1273.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Synchronise customer</text>
+<text x="2150" y="1290.5" text-anchor="middle" fill="#243348" font-size="14" class="task">availability</text>
+<circle cx="2095.0" cy="1253.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="2095.0" cy="1253.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1960,1254 L1981,1275 L1960,1296 L1939,1275 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1954,1269 L1966,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1966,1269 L1954,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="1960" y="1233" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Producer request?</text>
+<rect x="1711" y="1164" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1783" y="1205" text-anchor="middle" fill="#243348" font-size="14" class="task">Return update result</text>
+<rect x="1722" y="1172" width="12" height="8" rx="1" fill="#225e92" stroke="#225e92" stroke-width="1.1"/>
+<path d="M1722,1172 L1728,1176 L1734,1172" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<rect x="1711" y="1318" width="144" height="68" rx="8" fill="white" stroke="#354354" stroke-width="1.65"/>
+<text x="1783" y="1350.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Return / record</text>
+<text x="1783" y="1367.5" text-anchor="middle" fill="#243348" font-size="14" class="task">integration result</text>
+<circle cx="1728.0" cy="1330.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="1728.0" cy="1330.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1585,1254 L1606,1275 L1585,1296 L1564,1275 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1579,1269 L1591,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1591,1269 L1579,1281" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<circle cx="1400" cy="1275" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="1400" y="1303.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Availability update</text>
+<text x="1400" y="1318.5" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">handled</text>
+<rect x="2078" y="1486" width="144" height="68" rx="8" fill="#fff6ed" stroke="#9a4d25" stroke-width="1.65"/>
+<text x="2150" y="1518.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Record failure;</text>
+<text x="2150" y="1535.5" text-anchor="middle" fill="#243348" font-size="14" class="task">arrange follow-up</text>
+<circle cx="2095.0" cy="1498.0" r="4.3" fill="none" stroke="#354354" stroke-width="1.15" stroke-dasharray="1.7 1.1"/><circle cx="2095.0" cy="1498.0" r="1.8" fill="none" stroke="#354354" stroke-width="1"/>
+<path d="M1960,1499 L1981,1520 L1960,1541 L1939,1520 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1954,1514 L1966,1526" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1966,1514 L1954,1526" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<text x="1960" y="1478" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Producer request?</text>
+<rect x="1711" y="1411" width="144" height="68" rx="8" fill="#fff6ed" stroke="#9a4d25" stroke-width="1.65"/>
+<text x="1783" y="1443.5" text-anchor="middle" fill="#243348" font-size="14" class="task">Return follow-up</text>
+<text x="1783" y="1460.5" text-anchor="middle" fill="#243348" font-size="14" class="task">required</text>
+<rect x="1722" y="1419" width="12" height="8" rx="1" fill="#9a4d25" stroke="#9a4d25" stroke-width="1.1"/>
+<path d="M1722,1419 L1728,1423 L1734,1419" fill="none" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" />
+<path d="M1585,1499 L1606,1520 L1585,1541 L1564,1520 Z" fill="#fff" stroke="#354354" stroke-width="1.8"/>
+<path d="M1579,1514 L1591,1526" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<path d="M1591,1514 L1579,1526" fill="none" stroke="#354354" stroke-width="2" stroke-linejoin="round" />
+<circle cx="1400" cy="1520" r="17.0" fill="#fff" stroke="#354354" stroke-width="3.1"/>
+<text x="1400" y="1556" text-anchor="middle" fill="#243348" font-size="12" class="task" paint-order="stroke" stroke="#fff" stroke-width="5" stroke-linejoin="round">Update needs follow-up</text>
+<text x="43" y="1646" text-anchor="start" fill="#62758b" font-size="13" class="">2 pools   /   2 lanes   /   47 flow nodes   /   50 sequence flows   /   7 message flows</text>
+<text x="2456" y="1646" text-anchor="end" fill="#62758b" font-size="13" class="">Original process and gateway logic retained</text>
+</svg>

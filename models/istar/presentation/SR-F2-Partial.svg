@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1240" viewBox="0 0 1920 1240" role="img" aria-label="Partial SR presentation view for 02 Inventory / F2">
+  <title>Strategic Rationale | F2 stock and seasonal availability</title>
+  <desc>Partial view of the retained enterprise rationale. Original node IDs, shapes and internal relationships are preserved. The canonical enterprise model and original SVG files are unchanged.</desc>
+  <rect x="0" y="0" width="1920" height="1240" fill="#fff" stroke="none" />
+  <text x="44" y="55" font-family="Arial, sans-serif" font-size="34" fill="#172a40" font-weight="bold">Strategic Rationale | F2 stock and seasonal availability</text>
+  <text x="44" y="95" font-family="Arial, sans-serif" font-size="22" fill="#42556b">Partial view of the retained enterprise rationale. Original node IDs, shapes and internal relationships are preserved.</text>
+  <text x="44" y="132" font-family="Arial, sans-serif" font-size="20" fill="#66758a">Source baseline: Sprint 2 - Draft for group review - 17 November 2026</text>
+  <defs>
+    <marker id="dependency" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M5,2 L5,16 C18,16 18,2 5,2" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L12,7 L1,13 Z" fill="#52667d" />
+    </marker>
+    <marker id="and" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M12,1 V15" stroke="#52667d" stroke-width="3" />
+    </marker>
+    <marker id="neededBy" markerWidth="16" markerHeight="16" refX="10" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="9" cy="8" r="5" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+  </defs>
+  <rect x="40" y="176" width="1250" height="940" fill="#f8fafc" stroke="#8b9bad" rx="22" stroke-dasharray="10 7" />
+  <text x="64" y="212" font-family="Arial, sans-serif" font-size="22" fill="#172a40" font-weight="bold">Actor: Bristol Regional Food Network / Marketplace</text>
+  <text x="64" y="244" font-family="Arial, sans-serif" font-size="21" fill="#42556b">02 Inventory / F2 - partial actor view</text>
+  <svg x="60" y="270" width="1205" height="810" viewBox="2535 535 1190 800" preserveAspectRatio="xMidYMin meet" overflow="hidden">
+    <g data-source-id="L009">
+      <path id="L009" d="M 2757.5,765 L 2757.5,702 L 3120.0,702 L 3120.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="3133.0" y="672" width="46" height="23" fill="white" />
+      <text x="3156.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L010">
+      <path id="L010" d="M 3122.5,765 L 3122.5,702 L 3120.0,702 L 3120.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="3133.0" y="672" width="46" height="23" fill="white" />
+      <text x="3156.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L011">
+      <path id="L011" d="M 3487.5,765 L 3487.5,702 L 3120.0,702 L 3120.0,660" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#and)" />
+      <rect x="3133.0" y="672" width="46" height="23" fill="white" />
+      <text x="3156.0" y="689" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">AND</text>
+    </g>
+    <g data-source-id="L012">
+      <path id="L012" d="M 2950,1244.0 L 2572,1244.0 L 2572,817.5 L 2600,817.5" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#neededBy)" />
+      <rect x="2579.0" y="1133" width="106" height="23" fill="white" />
+      <text x="2632" y="1150" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">needed-by</text>
+    </g>
+    <g data-source-id="L013">
+      <path id="L013" d="M 2757.5,870 L 2865.0,1010" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="2783.25" y="923.0" width="56" height="23" fill="white" />
+      <text x="2811.25" y="940.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="L014">
+      <path id="L014" d="M 3122.5,870 L 2865.0,1010" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="2965.75" y="923.0" width="56" height="23" fill="white" />
+      <text x="2993.75" y="940.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="L015">
+      <path id="L015" d="M 3122.5,870 L 3455.0,1010" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="3260.75" y="923.0" width="56" height="23" fill="white" />
+      <text x="3288.75" y="940.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">hurt</text>
+    </g>
+    <g data-source-id="L016">
+      <path id="L016" d="M 3487.5,870 L 3455.0,1010" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#arrow)" />
+      <rect x="3443.25" y="923.0" width="56" height="23" fill="white" />
+      <text x="3471.25" y="940.0" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#42556b">help</text>
+    </g>
+    <g data-source-id="INV_G">
+      <ellipse id="INV_G" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="3120.0" cy="612.5" rx="180.0" ry="47.5" />
+      <text x="3120.0" y="607.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Stock and sale status</text>
+      <text x="3120.0" y="631.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">consistent</text>
+      <text x="2947" y="557" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_G</text>
+    </g>
+    <g data-source-id="INV_T1">
+      <polygon id="INV_T1" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="2622,765 2893,765 2915,817.5 2893,870 2622,870 2600,817.5" />
+      <text x="2757.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Validate and apply</text>
+      <text x="2757.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">stock/date changes</text>
+      <text x="2607" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_T1</text>
+    </g>
+    <g data-source-id="INV_T2">
+      <polygon id="INV_T2" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="2987,765 3258,765 3280,817.5 3258,870 2987,870 2965,817.5" />
+      <text x="3122.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Check version and sale</text>
+      <text x="3122.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">eligibility</text>
+      <text x="2972" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_T2</text>
+    </g>
+    <g data-source-id="INV_T3">
+      <polygon id="INV_T3" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="3352,765 3623,765 3645,817.5 3623,870 3352,870 3330,817.5" />
+      <text x="3487.5" y="812.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Commit stock/status and</text>
+      <text x="3487.5" y="836.8199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">synchronise availability</text>
+      <text x="3337" y="757" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_T3</text>
+    </g>
+    <g data-source-id="INV_Q1">
+      <path id="INV_Q1" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M2728.1,1030.9 C2668.9,1017.6 2657.8,1078.4 2724.4,1084.1 C2731.8,1109.75 2824.3,1112.6 2850.2,1091.7 C2939.0,1114.5 3035.2,1104.05 3024.1,1079.35 C3079.6,1062.25 3064.8,1021.4 3001.9,1030.9 C2961.2,1003.35 2876.1,1006.2 2853.9,1023.3 C2798.4,1000.5 2728.1,1009.05 2728.1,1030.9 Z" />
+      <text x="2865.0" y="1064.43" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Accurate sale availability</text>
+      <text x="2687" y="1002" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_Q1</text>
+    </g>
+    <g data-source-id="INV_Q2">
+      <path id="INV_Q2" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M3318.1,1030.9 C3258.9,1017.6 3247.8,1078.4 3314.4,1084.1 C3321.8,1109.75 3414.3,1112.6 3440.2,1091.7 C3529.0,1114.5 3625.2,1104.05 3614.1,1079.35 C3669.6,1062.25 3654.8,1021.4 3591.9,1030.9 C3551.2,1003.35 3466.1,1006.2 3443.9,1023.3 C3388.4,1000.5 3318.1,1009.05 3318.1,1030.9 Z" />
+      <text x="3455.0" y="1064.43" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Prompt update completion</text>
+      <text x="3277" y="1002" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_Q2</text>
+    </g>
+    <g data-source-id="INV_R">
+      <rect id="INV_R" fill="#fff" stroke="#546273" stroke-width="2.5" x="2950" y="1200" width="350" height="88" rx="0" />
+      <text x="3125.0" y="1238.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Current product, stock and</text>
+      <text x="3125.0" y="1263.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">version</text>
+      <text x="2957" y="1192" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">INV_R</text>
+    </g>
+  </svg>
+  <rect x="1312" y="176" width="568" height="940" fill="#fff" stroke="#d6dde6" rx="16" />
+  <text x="1338" y="214" font-family="Arial, sans-serif" font-size="23" fill="#172a40" font-weight="bold">Actor-level dependencies</text>
+  <text x="1338" y="246" font-family="Arial, sans-serif" font-size="18" fill="#42556b">SD context; no internal task endpoint is implied.</text>
+  <text x="1355" y="294" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace depends on</text>
+  <text x="1355" y="323" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Producer</text>
+  <g transform="translate(725,-198)" data-source-id="D03">
+    <rect id="D03" fill="#fff" stroke="#546273" stroke-width="2.5" x="630" y="570" width="340" height="88" rx="0" />
+    <text x="800.0" y="620.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Stock and seasonal dates</text>
+    <text x="637" y="562" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D03</text>
+  </g>
+  <text x="1355" y="539" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Producer depends on</text>
+  <text x="1355" y="568" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace</text>
+  <g transform="translate(725,-98)" data-source-id="D04">
+    <ellipse id="D04" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="800.0" cy="759.0" rx="170.0" ry="44.0" />
+    <text x="800.0" y="753.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Sale availability</text>
+    <text x="800.0" y="778.3199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">maintained</text>
+    <text x="637" y="707" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D04</text>
+  </g>
+  <text x="1355" y="784" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Customer / community buyer depends on</text>
+  <text x="1355" y="813" font-family="Arial, sans-serif" font-size="20" fill="#172a40" font-weight="bold">Marketplace</text>
+  <g transform="translate(-475,412)" data-source-id="D09">
+    <path id="D09" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M1874.2,469.36 C1819.8,457.04 1809.6,513.36 1870.8,518.64 C1877.6,542.4 1962.6,545.04 1986.4,525.68 C2068.0,546.8 2156.4,537.12 2146.2,514.24 C2197.2,498.4 2183.6,460.56 2125.8,469.36 C2088.4,443.84 2010.2,446.48 1989.8,462.32 C1938.8,441.2 1874.2,449.12 1874.2,469.36 Z" />
+    <text x="2000.0" y="488.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Trustworthy product</text>
+    <text x="2000.0" y="513.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">information</text>
+    <text x="1837" y="442" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D09</text>
+  </g>
+  <text x="1355" y="1015" font-family="Arial, sans-serif" font-size="18" fill="#42556b">The customer relies on the marketplace for D09.</text>
+  <text x="44" y="1155" font-family="Arial, sans-serif" font-size="22" fill="#172a40" font-weight="bold">Trade-off: version and eligibility checks help accuracy (INV_Q1) and hurt prompt update completion (INV_Q2).</text>
+  <text x="44" y="1194" font-family="Arial, sans-serif" font-size="19" fill="#42556b">T-head = AND refinement; arrow = OR refinement; open circle = needed-by. Help/hurt are qualitative design judgements.</text>
+</svg>

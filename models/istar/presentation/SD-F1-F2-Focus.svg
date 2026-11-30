@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="2280" viewBox="0 0 2800 2280" role="img" aria-label="SD enterprise view highlighting F1 and F2 dependencies">
+  <title>Strategic Dependency | F1 and F2 in enterprise context</title>
+  <desc>All 5 actors and 19 dependencies retained. Colour highlights the two implementation paths. The canonical enterprise model and original SVG files are unchanged.</desc>
+  <rect x="0" y="0" width="2800" height="2280" fill="#fff" stroke="none" />
+  <text x="44" y="55" font-family="Arial, sans-serif" font-size="34" fill="#172a40" font-weight="bold">Strategic Dependency | F1 and F2 in enterprise context</text>
+  <text x="44" y="95" font-family="Arial, sans-serif" font-size="22" fill="#42556b">All 5 actors and 19 dependencies retained. Colour highlights the two implementation paths.</text>
+  <text x="44" y="132" font-family="Arial, sans-serif" font-size="20" fill="#66758a">Source baseline: Sprint 2 - Draft for group review - 17 November 2026</text>
+  <defs>
+    <marker id="dependency" markerWidth="18" markerHeight="18" refX="9" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M5,2 L5,16 C18,16 18,2 5,2" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L12,7 L1,13 Z" fill="#52667d" />
+    </marker>
+    <marker id="and" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M12,1 V15" stroke="#52667d" stroke-width="3" />
+    </marker>
+    <marker id="neededBy" markerWidth="16" markerHeight="16" refX="10" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <circle cx="9" cy="8" r="5" fill="white" stroke="#52667d" stroke-width="2" />
+    </marker>
+  </defs>
+  <svg x="0" y="180" width="2800" height="1880" viewBox="0 220 2800 1880" overflow="hidden">
+    <g opacity="1" data-source-id="D01_a">
+      <path id="D01_a" d="M 1332.376965185215,918.972412606423 L 970,324.0" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D01_b">
+      <path id="D01_b" d="M 630,324.0 L 266.26835972594756,611.7521420834726" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D02_a">
+      <path id="D02_a" d="M 279.59516631482904,633.3009331279357 L 630,469.0" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D02_b">
+      <path id="D02_b" d="M 970,469.0 L 1320.9154831494143,926.8222931321429" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D03_a">
+      <path id="D03_a" d="M 1306.5677118771127,939.609693350881 L 970,614.0" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D03_b">
+      <path id="D03_b" d="M 630,614.0 L 288.83564057120753,664.0374393828896" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D04_a">
+      <path id="D04_a" d="M 288.3431152879712,699.0202357949994 L 630,759.0" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D04_b">
+      <path id="D04_b" d="M 970,759.0 L 1290.019639293566,960.6867959268752" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D05_a">
+      <path id="D05_a" d="M 1275.2455893059966,993.444056401292 L 970,904.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D05_b">
+      <path id="D05_b" d="M 630,904.0 L 278.47436802943315,729.0183520857623" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D06_a">
+      <path id="D06_a" d="M 265.05945695460383,749.7487547027752 L 630,1049.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D06_b">
+      <path id="D06_b" d="M 970,1049.0 L 1270.1267209080092,1035.7385867505764" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D07_a">
+      <path id="D07_a" d="M 1278.5345031354423,1076.3263755483429 L 970,1194.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D07_b">
+      <path id="D07_b" d="M 630,1194.0 L 252.45830319125554,762.7634840895674" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D18_a">
+      <path id="D18_a" d="M 242.03119541521198,770.8412395080549 L 630,1339.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D18_b">
+      <path id="D18_b" d="M 970,1339.0 L 1294.4307301840556,1105.8625683095972" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D08_a">
+      <path id="D08_a" d="M 2533.7316402740526,611.7521420834726 L 2170,324.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D08_b">
+      <path id="D08_b" d="M 1830,324.0 L 1467.623034814785,918.972412606423" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D09_a">
+      <path id="D09_a" d="M 2518.3416432350405,637.98121253715 L 2170,494.0" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D09_b">
+      <path id="D09_b" d="M 1830,494.0 L 1481.3487072914738,928.5978904459769" fill="none" stroke="#087f74" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D10_a">
+      <path id="D10_a" d="M 1498.9952851791109,945.7388968010358 L 1830,664.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D10_b">
+      <path id="D10_b" d="M 2170,664.0 L 2510.069465008013,676.0913587558405" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D11_a">
+      <path id="D11_a" d="M 2515.9256901749764,715.6165415845637 L 2170,834.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D11_b">
+      <path id="D11_b" d="M 1830,834.0 L 1518.2910502675234,976.0812887152683" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D12_a">
+      <path id="D12_a" d="M 2530.731222440336,744.2735198429583 L 2170,1004.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D12_b">
+      <path id="D12_b" d="M 1830,1004.0 L 1529.76300767209,1022.1538646523852" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D17_a">
+      <path id="D17_a" d="M 1523.2713732753798,1071.2815761666388 L 1830,1174.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D17_b">
+      <path id="D17_b" d="M 2170,1174.0 L 2545.9240960185125,761.3188812596771" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D19_a">
+      <path id="D19_a" d="M 2558.2885116710036,771.0587294454526 L 2170,1344.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D19_b">
+      <path id="D19_b" d="M 1830,1344.0 L 1504.9876802993842,1106.665422358155" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D13_a">
+      <path id="D13_a" d="M 1335.3400653822746,1142.778955728591 L 970,1780.0" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="D13_b">
+      <path id="D13_b" d="M 630,1780.0 L 289.756367364227,1802.682908842385" fill="none" stroke="#1e5cba" stroke-width="4.5" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D14_a">
+      <path id="D14_a" d="M 1475.727462385641,1135.6662265846155 L 1830,1630.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D14_b">
+      <path id="D14_b" d="M 2170,1630.0 L 2517.8675640026213,1769.1470256010487" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D15_a">
+      <path id="D15_a" d="M 1463.383736648163,1143.5011098118266 L 1830,1800.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D15_b">
+      <path id="D15_b" d="M 2170,1800.0 L 2510.0271504385228,1807.5561588986338" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D16_a">
+      <path id="D16_a" d="M 2516.3563840692946,1846.8510634420286 L 2170,1970.0" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="0.52" data-source-id="D16_b">
+      <path id="D16_b" d="M 1830,1970.0 L 1454.0784885142075,1148.2180911705934" fill="none" stroke="#52667d" stroke-width="2.3" marker-end="url(#dependency)" />
+    </g>
+    <g opacity="1" data-source-id="producer">
+      <ellipse id="producer" fill="#edf0f5" stroke="#263852" stroke-width="2.5" cx="180.0" cy="680.0" rx="110.0" ry="110.0" />
+      <text x="180.0" y="687.26" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Producer</text>
+    </g>
+    <g opacity="1" data-source-id="marketplace">
+      <ellipse id="marketplace" fill="#edf0f5" stroke="#263852" stroke-width="2.5" cx="1400.0" cy="1030.0" rx="130.0" ry="130.0" />
+      <text x="1400.0" y="1011.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Bristol Regional</text>
+      <text x="1400.0" y="1037.26" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Food Network /</text>
+      <text x="1400.0" y="1063.22" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Marketplace</text>
+    </g>
+    <g opacity="1" data-source-id="customer">
+      <ellipse id="customer" fill="#edf0f5" stroke="#263852" stroke-width="2.5" cx="2620.0" cy="680.0" rx="110.0" ry="110.0" />
+      <text x="2620.0" y="674.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Customer /</text>
+      <text x="2620.0" y="700.24" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">community buyer</text>
+    </g>
+    <g opacity="1" data-source-id="verifier">
+      <ellipse id="verifier" fill="#edf0f5" stroke="#263852" stroke-width="2.5" cx="180.0" cy="1810.0" rx="110.0" ry="110.0" />
+      <text x="180.0" y="1791.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Certification</text>
+      <text x="180.0" y="1817.26" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">verification</text>
+      <text x="180.0" y="1843.22" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">service</text>
+    </g>
+    <g opacity="1" data-source-id="payments">
+      <ellipse id="payments" fill="#edf0f5" stroke="#263852" stroke-width="2.5" cx="2620.0" cy="1810.0" rx="110.0" ry="110.0" />
+      <text x="2620.0" y="1791.3" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">Payment /</text>
+      <text x="2620.0" y="1817.26" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">settlement</text>
+      <text x="2620.0" y="1843.22" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#172a40">service</text>
+    </g>
+    <g opacity="1" data-source-id="D01">
+      <rect id="D01" fill="#fff" stroke="#1e5cba" stroke-width="3.5" x="630" y="280" width="340" height="88" rx="0" />
+      <text x="800.0" y="330.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Product details</text>
+      <text x="637" y="272" font-family="Arial, sans-serif" font-size="20" fill="#1e5cba" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D01</text>
+    </g>
+    <g opacity="1" data-source-id="D02">
+      <ellipse id="D02" fill="#e8f3ec" stroke="#1e5cba" stroke-width="3.5" cx="800.0" cy="469.0" rx="170.0" ry="44.0" />
+      <text x="800.0" y="463.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Validated listing</text>
+      <text x="800.0" y="488.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">published</text>
+      <text x="637" y="417" font-family="Arial, sans-serif" font-size="20" fill="#1e5cba" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D02</text>
+    </g>
+    <g opacity="1" data-source-id="D03">
+      <rect id="D03" fill="#fff" stroke="#087f74" stroke-width="3.5" x="630" y="570" width="340" height="88" rx="0" />
+      <text x="800.0" y="620.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Stock and seasonal dates</text>
+      <text x="637" y="562" font-family="Arial, sans-serif" font-size="20" fill="#087f74" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D03</text>
+    </g>
+    <g opacity="1" data-source-id="D04">
+      <ellipse id="D04" fill="#e8f3ec" stroke="#087f74" stroke-width="3.5" cx="800.0" cy="759.0" rx="170.0" ry="44.0" />
+      <text x="800.0" y="753.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Sale availability</text>
+      <text x="800.0" y="778.3199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">maintained</text>
+      <text x="637" y="707" font-family="Arial, sans-serif" font-size="20" fill="#087f74" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D04</text>
+    </g>
+    <g opacity="0.52" data-source-id="D05">
+      <polygon id="D05" fill="#eaf1ff" stroke="#255ba2" stroke-width="2.5" points="652,860 948,860 970,904.0 948,948 652,948 630,904.0" />
+      <text x="800.0" y="898.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Prepare producer-specific</text>
+      <text x="800.0" y="923.3199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">order</text>
+      <text x="637" y="852" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D05</text>
+    </g>
+    <g opacity="0.52" data-source-id="D06">
+      <ellipse id="D06" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="800.0" cy="1049.0" rx="170.0" ry="44.0" />
+      <text x="800.0" y="1055.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Sale proceeds settled</text>
+      <text x="637" y="997" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D06</text>
+    </g>
+    <g opacity="0.52" data-source-id="D07">
+      <rect id="D07" fill="#fff" stroke="#546273" stroke-width="2.5" x="630" y="1150" width="340" height="88" rx="0" />
+      <text x="800.0" y="1188.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Origin and traceability</text>
+      <text x="800.0" y="1213.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">records</text>
+      <text x="637" y="1142" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D07</text>
+    </g>
+    <g opacity="0.52" data-source-id="D18">
+      <path id="D18" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M674.2,1314.36 C619.8,1302.04 609.6,1358.36 670.8,1363.64 C677.6,1387.4 762.6,1390.04 786.4,1370.68 C868.0,1391.8 956.4,1382.12 946.2,1359.24 C997.2,1343.4 983.6,1305.56 925.8,1314.36 C888.4,1288.84 810.2,1291.48 789.8,1307.32 C738.8,1286.2 674.2,1294.12 674.2,1314.36 Z" />
+      <text x="800.0" y="1333.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Easy product and stock</text>
+      <text x="800.0" y="1358.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">updates</text>
+      <text x="637" y="1287" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D18</text>
+    </g>
+    <g opacity="0.52" data-source-id="D08">
+      <ellipse id="D08" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="2000.0" cy="324.0" rx="170.0" ry="44.0" />
+      <text x="2000.0" y="330.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Food order fulfilled</text>
+      <text x="1837" y="272" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D08</text>
+    </g>
+    <g opacity="1" data-source-id="D09">
+      <path id="D09" fill="#fff2d8" stroke="#087f74" stroke-width="3.5" d="M1874.2,469.36 C1819.8,457.04 1809.6,513.36 1870.8,518.64 C1877.6,542.4 1962.6,545.04 1986.4,525.68 C2068.0,546.8 2156.4,537.12 2146.2,514.24 C2197.2,498.4 2183.6,460.56 2125.8,469.36 C2088.4,443.84 2010.2,446.48 1989.8,462.32 C1938.8,441.2 1874.2,449.12 1874.2,469.36 Z" />
+      <text x="2000.0" y="488.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Trustworthy product</text>
+      <text x="2000.0" y="513.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">information</text>
+      <text x="1837" y="442" font-family="Arial, sans-serif" font-size="20" fill="#087f74" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D09</text>
+    </g>
+    <g opacity="0.52" data-source-id="D10">
+      <rect id="D10" fill="#fff" stroke="#546273" stroke-width="2.5" x="1830" y="620" width="340" height="88" rx="0" />
+      <text x="2000.0" y="670.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Order and contact details</text>
+      <text x="1837" y="612" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D10</text>
+    </g>
+    <g opacity="0.52" data-source-id="D11">
+      <ellipse id="D11" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="2000.0" cy="834.0" rx="170.0" ry="44.0" />
+      <text x="2000.0" y="840.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Quality concern resolved</text>
+      <text x="1837" y="782" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D11</text>
+    </g>
+    <g opacity="0.52" data-source-id="D12">
+      <rect id="D12" fill="#fff" stroke="#546273" stroke-width="2.5" x="1830" y="960" width="340" height="88" rx="0" />
+      <text x="2000.0" y="998.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Community and</text>
+      <text x="2000.0" y="1023.3199999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">sustainability information</text>
+      <text x="1837" y="952" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D12</text>
+    </g>
+    <g opacity="0.52" data-source-id="D17">
+      <rect id="D17" fill="#fff" stroke="#546273" stroke-width="2.5" x="1830" y="1130" width="340" height="88" rx="0" />
+      <text x="2000.0" y="1180.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Quality concern report</text>
+      <text x="1837" y="1122" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D17</text>
+    </g>
+    <g opacity="0.52" data-source-id="D19">
+      <path id="D19" fill="#fff2d8" stroke="#916412" stroke-width="2.5" d="M1874.2,1319.36 C1819.8,1307.04 1809.6,1363.36 1870.8,1368.64 C1877.6,1392.4 1962.6,1395.04 1986.4,1375.68 C2068.0,1396.8 2156.4,1387.12 2146.2,1364.24 C2197.2,1348.4 2183.6,1310.56 2125.8,1319.36 C2088.4,1293.84 2010.2,1296.48 1989.8,1312.32 C1938.8,1291.2 1874.2,1299.12 1874.2,1319.36 Z" />
+      <text x="2000.0" y="1338.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Convenient multi-vendor</text>
+      <text x="2000.0" y="1363.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">shopping</text>
+      <text x="1837" y="1292" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D19</text>
+    </g>
+    <g opacity="1" data-source-id="D13">
+      <rect id="D13" fill="#fff" stroke="#1e5cba" stroke-width="3.5" x="630" y="1730" width="340" height="100" rx="0" />
+      <text x="800.0" y="1786.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Certification check result</text>
+      <text x="637" y="1722" font-family="Arial, sans-serif" font-size="20" fill="#1e5cba" stroke="white" stroke-width="3" paint-order="stroke" font-weight="bold">D13</text>
+    </g>
+    <g opacity="0.52" data-source-id="D14">
+      <ellipse id="D14" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="2000.0" cy="1630.0" rx="170.0" ry="50.0" />
+      <text x="2000.0" y="1636.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Payment authorised</text>
+      <text x="1837" y="1572" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D14</text>
+    </g>
+    <g opacity="0.52" data-source-id="D15">
+      <ellipse id="D15" fill="#e8f3ec" stroke="#245a3b" stroke-width="2.5" cx="2000.0" cy="1800.0" rx="170.0" ry="50.0" />
+      <text x="2000.0" y="1794.54" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Producer settlement</text>
+      <text x="2000.0" y="1819.32" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">executed</text>
+      <text x="1837" y="1742" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D15</text>
+    </g>
+    <g opacity="0.52" data-source-id="D16">
+      <rect id="D16" fill="#fff" stroke="#546273" stroke-width="2.5" x="1830" y="1920" width="340" height="100" rx="0" />
+      <text x="2000.0" y="1976.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#172a40">Settlement instructions</text>
+      <text x="1837" y="1912" font-family="Arial, sans-serif" font-size="15" fill="#65768a" stroke="white" stroke-width="3" paint-order="stroke">D16</text>
+    </g>
+  </svg>
+  <rect x="44" y="2100" width="2712" height="135" fill="#f8fafc" stroke="#d6dde6" rx="12" />
+  <text x="70" y="2138" font-family="Arial, sans-serif" font-size="23" fill="#1e5cba" font-weight="bold">F1  D01 Product details  |  D02 Validated listing published  |  D13 Certification check result</text>
+  <text x="70" y="2176" font-family="Arial, sans-serif" font-size="23" fill="#087f74" font-weight="bold">F2  D03 Stock and seasonal dates  |  D04 Sale availability maintained  |  D09 Trustworthy product information</text>
+  <text x="70" y="2214" font-family="Arial, sans-serif" font-size="20" fill="#172a40">D-shaped markers: depender -&gt; dependum -&gt; dependee. D13 applies only when certification is claimed; D11/D17 only when a concern is reported.</text>
+</svg>
