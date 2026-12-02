@@ -30,6 +30,11 @@ Submit the simulated organic claim `DEMO-UNAVAILABLE`. The marketplace creates a
 
 For CLI usage, variables, message recovery and configuration, see [runtime instructions](../../src/sprint3_runtime/README.txt).
 
+## Final review preparation
+
+- [Task 2 integration](task2-integration.md) describes the current component interfaces, data ownership and proposed integration checks.
+- [Strategic BPMN review](strategic-bpmn-review.md) records the tutor's feedback on the retained Sprint 1 baseline and the checks for the revision.
+
 ## Behaviour
 
 - F1 records the pending follow-up, its responsible business role, timestamps and state transitions. Successful reverification/publication resolves it; cancellation closes it without creating a published product.
