@@ -19,6 +19,7 @@ from sprint2_runtime.samples import listing_details
 from sprint3_runtime.store import Store
 from sprint3_runtime.worker import Worker
 from sprint3_runtime.exercise import exclusive_exercise
+from sprint3_runtime.tasklist import demo_tasklist
 
 MANIFEST = ROOT / "models/sprint3/execution-manifest.json"
 STATE = ROOT / "work/sprint3-manual-latest.json"
@@ -60,6 +61,11 @@ def main():
     (ROOT / "work").mkdir(exist_ok=True)
     client = CamundaClient.from_env(os.environ.get("CAMUNDA_REST_URL", "http://127.0.0.1:8080/v2"))
     ensure_engine(client)
+    with demo_tasklist(client.base_url) as tasklist:
+        run_walkthrough(client, args, tasklist)
+
+
+def run_walkthrough(client, args, tasklist):
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     deployment = client.deploy([MANIFEST.parent / m["resource"] for m in manifest["models"].values()] +
                                [MANIFEST.parent / f for f in manifest["forms"]])
@@ -81,11 +87,11 @@ def main():
         f1 = client.start("F1_ProducerProcess_S3", base | {"requestId": "f1-" + run_id, "details": details})
         task = demo.user_task(f1["processInstanceKey"], "F1_Submit")
         record(status="waiting_f1", productId=base["productId"], f1InstanceKey=f1["processInstanceKey"], f1TaskKey=task["userTaskKey"])
-        print("Open http://localhost:8080/tasklist (demo / demo). Assign and complete the S3 product task.", flush=True)
+        print(f"Open {tasklist} (demo / demo). Assign and complete the S3 product task.", flush=True)
         if args.pending:
             print("Then complete Review verification follow-up: retry with the controlled verified fixture, or cancel.", flush=True)
         if not args.no_browser:
-            webbrowser.open("http://localhost:8080/tasklist")
+            webbrowser.open(tasklist)
         f1_done = demo.completed(f1["processInstanceKey"])
         try:
             before = store.get_product(base["productId"])

@@ -30,7 +30,7 @@
       }
     },
     {
-      "type": "select",
+      "type": "radio",
       "id": "S3_FollowupDecision",
       "key": "followUpDecision",
       "label": "Follow-up action",
@@ -53,7 +53,7 @@
       }
     },
     {
-      "type": "select",
+      "type": "radio",
       "id": "S3_FollowupOutcome",
       "key": "verificationOutcome",
       "label": "Simulated provider outcome",

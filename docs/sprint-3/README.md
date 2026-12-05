@@ -17,7 +17,7 @@ The strategic revision highlights the order path and keeps weekly settlement and
 
 ## Start and demonstrate
 
-Python 3.10+ and the configured Camunda Run 8.10.9 installation are required. Double-click `Run-Sprint3.cmd` on the configured Windows computer. It deploys both processes and all four Forms, starts the worker and waits for actual Tasklist input. Login to local Tasklist with the configured demo account. Complete product submission, then change the new stock task from 10 to 6. Inspect completed instances in Operate and `work/sprint3-manual-latest.json`.
+Python 3.10+ and the configured Camunda Run 8.10.9 installation are required. Double-click `Run-Sprint3.cmd` on the configured Windows computer. It deploys both processes and all four Forms, starts the worker and waits for actual Tasklist input. Open the Tasklist URL printed by the launcher and sign in with the configured demo account. This local URL enables focus recovery for invalid F2 quantity submissions during the walkthrough. Complete product submission, then change the new stock task from 10 to 6. Inspect completed instances in Operate and `work/sprint3-manual-latest.json`.
 
 To include the verification follow-up form:
 
