@@ -1,6 +1,6 @@
 {
   "scenario": "pending-cancel",
-  "runId": "974acb0c-dc39-4d2a-9301-12a603a56026",
+  "runId": "fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
   "engineExecuted": true,
   "assertions": [
     {
@@ -29,19 +29,19 @@
     {
       "processDefinitionId": "F1_ProducerProcess_S3",
       "processDefinitionName": "Producer - Submit and correct product details | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:10.441Z",
-      "endDate": "2026-11-25T22:54:12.077Z",
+      "startDate": "2026-12-06T18:36:51.316Z",
+      "endDate": "2026-12-06T18:36:53.338Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760001",
-      "processDefinitionKey": "2251799813756723",
+      "processInstanceKey": "2251799813688601",
+      "processDefinitionKey": "2251799813685330",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760001",
+      "rootProcessInstanceKey": "2251799813688601",
       "tags": [],
       "businessId": null
     }
@@ -50,19 +50,19 @@
     {
       "processDefinitionId": "F1_Process_S3",
       "processDefinitionName": "F1 - Marketplace product validation and publication | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:10.773Z",
-      "endDate": "2026-11-25T22:54:12.079Z",
+      "startDate": "2026-12-06T18:36:51.678Z",
+      "endDate": "2026-12-06T18:36:53.344Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760028",
-      "processDefinitionKey": "2251799813756724",
+      "processInstanceKey": "2251799813688628",
+      "processDefinitionKey": "2251799813685331",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760028",
+      "rootProcessInstanceKey": "2251799813688628",
       "tags": [],
       "businessId": null
     }
@@ -75,19 +75,19 @@
       "followUps": [
         {
           "assignedRole": "Catalogue and producer support",
-          "createdAt": "2026-11-25T22:54:11.712087+00:00",
+          "createdAt": "2026-12-06T18:36:52.644816+00:00",
           "followUpRequired": true,
           "followUpStatus": "pending",
           "pendingReason": "provider_unavailable",
-          "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
-          "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "productId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
+          "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
           "status": "verification_pending",
-          "updatedAt": "2026-11-25T22:54:11.712087+00:00",
+          "updatedAt": "2026-12-06T18:36:52.644816+00:00",
           "verificationMode": "mock",
           "verificationStatus": "unavailable"
         }
       ],
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026"
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e"
     },
     {
       "label": "after follow-up cancel",
@@ -96,25 +96,25 @@
       "followUps": [
         {
           "assignedRole": "Catalogue and producer support",
-          "createdAt": "2026-11-25T22:54:11.712087+00:00",
+          "createdAt": "2026-12-06T18:36:52.644816+00:00",
           "followUpNotes": "Producer withdraws this demo request",
           "followUpRequired": false,
           "followUpStatus": "cancelled",
           "pendingReason": "follow_up_cancelled",
-          "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
-          "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+          "productId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
+          "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
           "status": "verification_cancelled",
-          "updatedAt": "2026-11-25T22:54:12.066893+00:00",
+          "updatedAt": "2026-12-06T18:36:53.328160+00:00",
           "verificationMode": "mock",
           "verificationStatus": "unavailable"
         }
       ],
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026"
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e"
     }
   ],
   "taskCompletions": [
     {
-      "userTaskKey": "2251799813760013",
+      "userTaskKey": "2251799813688613",
       "elementId": "F1_Submit",
       "method": "REST user-task completion",
       "variables": {
@@ -125,8 +125,8 @@
           "farmOrigin": "Demo Bristol farm",
           "price": 2.5,
           "quantity": 10,
-          "startDate": "2026-11-01",
-          "endDate": "2026-11-30",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-31",
           "organicClaim": true,
           "allergens": [],
           "certificationReference": "DEMO-UNAVAILABLE"
@@ -135,7 +135,7 @@
       }
     },
     {
-      "userTaskKey": "2251799813760094",
+      "userTaskKey": "2251799813688694",
       "elementId": "F1_ReviewPending",
       "method": "REST user-task completion",
       "variables": {
@@ -147,59 +147,59 @@
   ],
   "completedJobs": [
     {
-      "jobKey": "2251799813760024",
+      "jobKey": "2251799813688624",
       "elementId": "F1_SendDetails",
-      "processInstanceKey": "2251799813760001",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688601",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760046",
+      "jobKey": "2251799813688646",
       "elementId": "F1_Validate",
-      "processInstanceKey": "2251799813760028",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688628",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760074",
+      "jobKey": "2251799813688674",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813760028",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688628",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760087",
+      "jobKey": "2251799813688687",
       "elementId": "F1_Pending",
-      "processInstanceKey": "2251799813760028",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688628",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760110",
+      "jobKey": "2251799813688712",
       "elementId": "F1_ClosePending",
-      "processInstanceKey": "2251799813760028",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688628",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760115",
+      "jobKey": "2251799813688717",
       "elementId": "F1_PendingNotify",
-      "processInstanceKey": "2251799813760028",
-      "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+      "processInstanceKey": "2251799813688628",
+      "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
       "state": "COMPLETED"
     }
   ],
   "followUp": {
     "assignedRole": "Catalogue and producer support",
-    "createdAt": "2026-11-25T22:54:11.712087+00:00",
+    "createdAt": "2026-12-06T18:36:52.644816+00:00",
     "followUpNotes": "Producer withdraws this demo request",
     "followUpRequired": false,
     "followUpStatus": "cancelled",
     "pendingReason": "follow_up_cancelled",
-    "productId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
-    "requestId": "pending-974acb0c-dc39-4d2a-9301-12a603a56026",
+    "productId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
+    "requestId": "pending-fa1f1052-0235-47fd-81cf-2d40dbb4d94e",
     "status": "verification_cancelled",
-    "updatedAt": "2026-11-25T22:54:12.066893+00:00",
+    "updatedAt": "2026-12-06T18:36:53.328160+00:00",
     "verificationMode": "mock",
     "verificationStatus": "unavailable"
   },

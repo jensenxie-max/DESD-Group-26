@@ -191,7 +191,8 @@ def recovery(client, db, day, work):
     result = subprocess.run([sys.executable, "-B", str(Path(__file__).resolve()), "--crash-worker",
         str(db), "--checkpoint", str(checkpoint)], cwd=ROOT, env=env,
         capture_output=True, text=True, timeout=100, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
-    (EVIDENCE / "recovery-worker.txt").write_text(result.stdout + result.stderr, encoding="utf-8")
+    if result.stdout or result.stderr:
+        (work / "recovery-worker.txt").write_text(result.stdout + result.stderr, encoding="utf-8")
     if result.returncode != 73 or not checkpoint.is_file():
         raise RuntimeError(f"Worker did not exit at the controlled checkpoint: {result.returncode}")
     crash = json.loads(checkpoint.read_text(encoding="utf-8"))

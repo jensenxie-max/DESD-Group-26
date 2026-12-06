@@ -1,9 +1,9 @@
 {
-  "runId": "a7273283-ceec-41bd-a1ba-dae3be91a80d",
+  "runId": "6bb560b2-b099-45e5-abf3-f4c858a01496",
   "scenario": "organic",
-  "recordedAt": "2026-11-25T22:53:30.535812+00:00",
-  "businessDate": "2026-11-26",
-  "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+  "recordedAt": "2026-12-06T18:36:12.051672+00:00",
+  "businessDate": "2026-12-07",
+  "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
   "engineExecuted": true,
   "certificationMode": "mock fixtures; no external certification provider contacted",
   "formInteraction": "Automated REST completion of actual Camunda user tasks",
@@ -11,38 +11,38 @@
     {
       "processDefinitionId": "F1_ProducerProcess_S3",
       "processDefinitionName": "Producer - Submit and correct product details | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:53:25.668Z",
-      "endDate": "2026-11-25T22:53:27.269Z",
+      "startDate": "2026-12-06T18:36:05.990Z",
+      "endDate": "2026-12-06T18:36:07.690Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813757397",
-      "processDefinitionKey": "2251799813756723",
+      "processInstanceKey": "2251799813686003",
+      "processDefinitionKey": "2251799813685330",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813757397",
+      "rootProcessInstanceKey": "2251799813686003",
       "tags": [],
       "businessId": null
     },
     {
       "processDefinitionId": "F2_ProducerProcess_S3",
       "processDefinitionName": "Producer stock and sale-date request | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:53:27.589Z",
-      "endDate": "2026-11-25T22:53:30.189Z",
+      "startDate": "2026-12-06T18:36:08.340Z",
+      "endDate": "2026-12-06T18:36:11.366Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813757521",
-      "processDefinitionKey": "2251799813756726",
+      "processInstanceKey": "2251799813686129",
+      "processDefinitionKey": "2251799813685326",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813757521",
+      "rootProcessInstanceKey": "2251799813686129",
       "tags": [],
       "businessId": null
     }
@@ -51,38 +51,38 @@
     {
       "processDefinitionId": "F1_Process_S3",
       "processDefinitionName": "F1 - Marketplace product validation and publication | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:53:26.002Z",
-      "endDate": "2026-11-25T22:53:27.274Z",
+      "startDate": "2026-12-06T18:36:06.379Z",
+      "endDate": "2026-12-06T18:36:07.698Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813757424",
-      "processDefinitionKey": "2251799813756724",
+      "processInstanceKey": "2251799813686030",
+      "processDefinitionKey": "2251799813685331",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813757424",
+      "rootProcessInstanceKey": "2251799813686030",
       "tags": [],
       "businessId": null
     },
     {
       "processDefinitionId": "F2_Process_S3",
       "processDefinitionName": "F2 - Inventory and seasonal availability | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:53:27.598Z",
-      "endDate": "2026-11-25T22:53:30.195Z",
+      "startDate": "2026-12-06T18:36:08.361Z",
+      "endDate": "2026-12-06T18:36:11.370Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813757535",
-      "processDefinitionKey": "2251799813756725",
+      "processInstanceKey": "2251799813686143",
+      "processDefinitionKey": "2251799813685325",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813757535",
+      "rootProcessInstanceKey": "2251799813686143",
       "tags": [],
       "businessId": null
     }
@@ -97,26 +97,26 @@
         "category": "Vegetables",
         "certificationReference": "DEMO-VALID",
         "description": "Carrots sold by the box",
-        "endDate": "2026-11-30",
+        "endDate": "2026-12-31",
         "farmOrigin": "Demo Bristol farm",
         "name": "Local carrots",
         "organicClaim": true,
         "price": 2.5,
         "processedChangeIds": [],
         "producerId": "demo-producer",
-        "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+        "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
         "published": true,
         "quantity": 10,
-        "startDate": "2026-11-01",
+        "startDate": "2026-12-01",
         "version": 0
       },
       "customerAvailability": {
-        "product_id": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+        "product_id": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
         "version": 0,
         "available": 1
       },
       "followUps": [],
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d"
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496"
     },
     {
       "label": "after valid F2 stock update",
@@ -126,31 +126,31 @@
         "category": "Vegetables",
         "certificationReference": "DEMO-VALID",
         "description": "Carrots sold by the box",
-        "endDate": "2026-11-30",
+        "endDate": "2026-12-31",
         "farmOrigin": "Demo Bristol farm",
         "name": "Local carrots",
         "organicClaim": true,
         "price": 2.5,
         "processedChangeIds": [],
         "producerId": "demo-producer",
-        "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+        "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
         "published": true,
         "quantity": 6,
-        "startDate": "2026-11-01",
+        "startDate": "2026-12-01",
         "version": 1
       },
       "customerAvailability": {
-        "product_id": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+        "product_id": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
         "version": 1,
         "available": 1
       },
       "followUps": [],
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d"
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496"
     }
   ],
   "taskCompletions": [
     {
-      "userTaskKey": "2251799813757409",
+      "userTaskKey": "2251799813686015",
       "elementId": "F1_Submit",
       "method": "REST user-task completion",
       "variables": {
@@ -161,8 +161,8 @@
           "farmOrigin": "Demo Bristol farm",
           "price": 2.5,
           "quantity": 10,
-          "startDate": "2026-11-01",
-          "endDate": "2026-11-30",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-31",
           "organicClaim": true,
           "allergens": [],
           "certificationReference": "DEMO-VALID"
@@ -171,143 +171,143 @@
       }
     },
     {
-      "userTaskKey": "2251799813757598",
+      "userTaskKey": "2251799813686206",
       "elementId": "F2_EnterStockChange",
       "method": "REST user-task completion",
       "variables": {
         "producerQuantity": 6,
-        "producerStartDate": "2026-11-01",
-        "producerEndDate": "2026-11-30"
+        "producerStartDate": "2026-12-01",
+        "producerEndDate": "2026-12-31"
       }
     }
   ],
   "completedJobs": [
     {
-      "jobKey": "2251799813757420",
+      "jobKey": "2251799813686026",
       "elementId": "F1_SendDetails",
-      "processInstanceKey": "2251799813757397",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686003",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757442",
+      "jobKey": "2251799813686048",
       "elementId": "F1_Validate",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757470",
+      "jobKey": "2251799813686076",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757485",
+      "jobKey": "2251799813686091",
       "elementId": "F1_Publish",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757492",
+      "jobKey": "2251799813686098",
       "elementId": "F1_Availability",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757499",
+      "jobKey": "2251799813686105",
       "elementId": "F1_Notify",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757531",
+      "jobKey": "2251799813686139",
       "elementId": "F2_RequestContext",
-      "processInstanceKey": "2251799813757521",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686129",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757550",
+      "jobKey": "2251799813686158",
       "elementId": "F2_Load",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757570",
+      "jobKey": "2251799813686178",
       "elementId": "F2_SendContext",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757610",
+      "jobKey": "2251799813686220",
       "elementId": "F2_SubmitStockChange",
-      "processInstanceKey": "2251799813757521",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686129",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757622",
+      "jobKey": "2251799813686232",
       "elementId": "F2_Producer",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757637",
+      "jobKey": "2251799813686247",
       "elementId": "F2_Prepare",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757645",
+      "jobKey": "2251799813686255",
       "elementId": "F2_Assess",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757654",
+      "jobKey": "2251799813686264",
       "elementId": "F2_Available",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757662",
+      "jobKey": "2251799813686272",
       "elementId": "F2_Save",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757672",
+      "jobKey": "2251799813686282",
       "elementId": "F2_Sync",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813757681",
+      "jobKey": "2251799813686291",
       "elementId": "F2_Notify",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED"
     }
   ],
   "businessResults": [
     {
-      "jobKey": "2251799813757442",
+      "jobKey": "2251799813686048",
       "elementId": "F1_Validate",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED",
       "result": {
         "candidateProduct": {
@@ -316,14 +316,14 @@
           "category": "Vegetables",
           "certificationReference": "DEMO-VALID",
           "description": "Carrots sold by the box",
-          "endDate": "2026-11-30",
+          "endDate": "2026-12-31",
           "farmOrigin": "Demo Bristol farm",
           "name": "Local carrots",
           "organicClaim": true,
           "price": 2.5,
           "published": false,
           "quantity": 10,
-          "startDate": "2026-11-01"
+          "startDate": "2026-12-01"
         },
         "informationValid": true,
         "organicClaim": true,
@@ -333,10 +333,10 @@
       }
     },
     {
-      "jobKey": "2251799813757470",
+      "jobKey": "2251799813686076",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813757424",
-      "requestId": "f1-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686030",
+      "requestId": "f1-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED",
       "result": {
         "followUpDecision": null,
@@ -351,10 +351,10 @@
       }
     },
     {
-      "jobKey": "2251799813757622",
+      "jobKey": "2251799813686232",
       "elementId": "F2_Producer",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED",
       "result": {
         "candidateProduct": {
@@ -363,17 +363,17 @@
           "category": "Vegetables",
           "certificationReference": "DEMO-VALID",
           "description": "Carrots sold by the box",
-          "endDate": "2026-11-30",
+          "endDate": "2026-12-31",
           "farmOrigin": "Demo Bristol farm",
           "name": "Local carrots",
           "organicClaim": true,
           "price": 2.5,
           "processedChangeIds": [],
           "producerId": "demo-producer",
-          "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+          "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
           "published": true,
           "quantity": 6,
-          "startDate": "2026-11-01",
+          "startDate": "2026-12-01",
           "version": 1
         },
         "errors": [],
@@ -383,10 +383,10 @@
       }
     },
     {
-      "jobKey": "2251799813757662",
+      "jobKey": "2251799813686272",
       "elementId": "F2_Save",
-      "processInstanceKey": "2251799813757535",
-      "requestId": "f2-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+      "processInstanceKey": "2251799813686143",
+      "requestId": "f2-6bb560b2-b099-45e5-abf3-f4c858a01496",
       "state": "COMPLETED",
       "result": {
         "candidateProduct": {
@@ -395,17 +395,17 @@
           "category": "Vegetables",
           "certificationReference": "DEMO-VALID",
           "description": "Carrots sold by the box",
-          "endDate": "2026-11-30",
+          "endDate": "2026-12-31",
           "farmOrigin": "Demo Bristol farm",
           "name": "Local carrots",
           "organicClaim": true,
           "price": 2.5,
           "processedChangeIds": [],
           "producerId": "demo-producer",
-          "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+          "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
           "published": true,
           "quantity": 6,
-          "startDate": "2026-11-01",
+          "startDate": "2026-12-01",
           "version": 1
         },
         "commitConfirmed": true,
@@ -417,17 +417,17 @@
           "category": "Vegetables",
           "certificationReference": "DEMO-VALID",
           "description": "Carrots sold by the box",
-          "endDate": "2026-11-30",
+          "endDate": "2026-12-31",
           "farmOrigin": "Demo Bristol farm",
           "name": "Local carrots",
           "organicClaim": true,
           "price": 2.5,
           "processedChangeIds": [],
           "producerId": "demo-producer",
-          "productId": "demo-a7273283-ceec-41bd-a1ba-dae3be91a80d",
+          "productId": "demo-6bb560b2-b099-45e5-abf3-f4c858a01496",
           "published": true,
           "quantity": 6,
-          "startDate": "2026-11-01",
+          "startDate": "2026-12-01",
           "version": 1
         },
         "status": "applied",

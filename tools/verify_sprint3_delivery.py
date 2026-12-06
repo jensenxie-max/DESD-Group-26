@@ -1,4 +1,5 @@
-"""Recheck local code/models and the captured week-one engine results."""
+"""Check local code and models against the saved Sprint 3 engine run."""
+from datetime import datetime, timezone
 import hashlib
 import json
 import os
@@ -40,7 +41,8 @@ def main():
     hashes = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
               for folder in ("src/sprint3_runtime", "models/sprint3")
               for p in (ROOT / folder).rglob("*") if p.is_file() and "__pycache__" not in p.parts}
-    result = {"allPassed": all(c["exitCode"] == 0 for c in results), "checks": results,
+    result = {"checkedAt": datetime.now(timezone.utc).isoformat(), "engineRecordedAt": engine["recordedAt"],
+              "allPassed": all(c["exitCode"] == 0 for c in results), "checks": results,
               "pythonTestsPassed": count, "engineExecuted": True,
               "engineScenarios": len(engine["cases"]), "engineAssertionsPassed": engine["assertionsPassed"],
               "sourceHashes": hashes, "scope": "Local checks rerun now; engine records read from captured scenarios, not rerun by this command"}

@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-11-25T22:54:26.179126+00:00",
+  "recordedAt": "2026-12-06T18:37:08.689547+00:00",
   "engineExecuted": true,
   "topology": {
     "brokers": [
@@ -19,7 +19,7 @@
         "version": "8.10.9"
       }
     ],
-    "clusterId": "08507430-0358-4979-b321-a1945bd9232f",
+    "clusterId": "12708ceb-164c-4380-b88f-d17f80a44ba2",
     "clusterSize": 1,
     "partitionsCount": 1,
     "replicationFactor": 1,
@@ -27,16 +27,16 @@
     "lastCompletedChangeId": "-1"
   },
   "deployment": {
-    "deploymentKey": "2251799813756722",
+    "deploymentKey": "2251799813685324",
     "tenantId": "<default>",
     "deployments": [
       {
         "processDefinition": {
           "processDefinitionId": "F2_Process_S3",
-          "processDefinitionVersion": 3,
+          "processDefinitionVersion": 1,
           "resourceName": "F2-Sprint3.bpmn",
           "tenantId": "<default>",
-          "processDefinitionKey": "2251799813756725"
+          "processDefinitionKey": "2251799813685325"
         },
         "decisionDefinition": null,
         "decisionRequirements": null,
@@ -46,10 +46,10 @@
       {
         "processDefinition": {
           "processDefinitionId": "F2_ProducerProcess_S3",
-          "processDefinitionVersion": 3,
+          "processDefinitionVersion": 1,
           "resourceName": "F2-Sprint3.bpmn",
           "tenantId": "<default>",
-          "processDefinitionKey": "2251799813756726"
+          "processDefinitionKey": "2251799813685326"
         },
         "decisionDefinition": null,
         "decisionRequirements": null,
@@ -59,10 +59,10 @@
       {
         "processDefinition": {
           "processDefinitionId": "F1_ProducerProcess_S3",
-          "processDefinitionVersion": 3,
+          "processDefinitionVersion": 1,
           "resourceName": "F1-Sprint3.bpmn",
           "tenantId": "<default>",
-          "processDefinitionKey": "2251799813756723"
+          "processDefinitionKey": "2251799813685330"
         },
         "decisionDefinition": null,
         "decisionRequirements": null,
@@ -72,10 +72,10 @@
       {
         "processDefinition": {
           "processDefinitionId": "F1_Process_S3",
-          "processDefinitionVersion": 3,
+          "processDefinitionVersion": 1,
           "resourceName": "F1-Sprint3.bpmn",
           "tenantId": "<default>",
-          "processDefinitionKey": "2251799813756724"
+          "processDefinitionKey": "2251799813685331"
         },
         "decisionDefinition": null,
         "decisionRequirements": null,
@@ -88,10 +88,10 @@
         "decisionRequirements": null,
         "form": {
           "formId": "f2-stock-dates-proposed",
-          "version": 4,
+          "version": 1,
           "resourceName": "F2-Stock-and-Sale-Dates.form",
           "tenantId": "<default>",
-          "formKey": "2251799813756727"
+          "formKey": "2251799813685327"
         },
         "resource": null
       },
@@ -101,10 +101,10 @@
         "decisionRequirements": null,
         "form": {
           "formId": "f1-correct-product-proposed",
-          "version": 4,
+          "version": 1,
           "resourceName": "F1-Correct-Product-Details.form",
           "tenantId": "<default>",
-          "formKey": "2251799813756728"
+          "formKey": "2251799813685328"
         },
         "resource": null
       },
@@ -114,10 +114,10 @@
         "decisionRequirements": null,
         "form": {
           "formId": "f1-submit-product-proposed",
-          "version": 4,
+          "version": 1,
           "resourceName": "F1-Product-Details.form",
           "tenantId": "<default>",
-          "formKey": "2251799813756729"
+          "formKey": "2251799813685329"
         },
         "resource": null
       },
@@ -127,16 +127,16 @@
         "decisionRequirements": null,
         "form": {
           "formId": "f1-verification-follow-up-s3",
-          "version": 3,
+          "version": 1,
           "resourceName": "F1-Verification-Follow-up.form",
           "tenantId": "<default>",
-          "formKey": "2251799813756730"
+          "formKey": "2251799813685332"
         },
         "resource": null
       }
     ]
   },
-  "businessDate": "2026-11-26",
+  "businessDate": "2026-12-07",
   "cases": [
     {
       "scenario": "happy",
@@ -206,12 +206,13 @@
     "models/sprint3/F2-Sprint3.bpmn": "c744ff9a3c45197dbbbe27f2d49a900f4b6fa0e554bf0b7325965b367b93304a",
     "models/sprint3/forms/F1-Correct-Product-Details.form": "7d263f4a1a49d16f843d1b9477f04802e69cb80205094be23194643ccdfcfa21",
     "models/sprint3/forms/F1-Product-Details.form": "3faaa691de216fbd5ddd371f505cefdca11b682337f2909e6742d765b8b6ac60",
-    "models/sprint3/forms/F1-Verification-Follow-up.form": "a97e5d9f7832d6ac5c2993619896a7ac41f044588f196fceb426ba7e1043aabd",
+    "models/sprint3/forms/F1-Verification-Follow-up.form": "ccfa2688f112ff043753104bf677a3fbcb931e49cae6b450f9646909eb59efe4",
     "models/sprint3/forms/F2-Stock-and-Sale-Dates.form": "0433c92936be584414d8ab2620415ad4b87de914cf8774b62d46469b402c9b85",
     "src/sprint3_runtime/api.py": "4760f3b0eaed9216328bc93a6240a1623f3529cb36cf2e4a0f6852546eed81f6",
     "src/sprint3_runtime/business.py": "ea49d4017b6bc96b784c19939594da984aa1e1d16f6a5dee36a7485ad2d2189b",
     "src/sprint3_runtime/exercise.py": "90944961e7fdbdd2f379bc18dc55c9a2dd36adbc7f24bb12b67fba99d8ad3b9d",
     "src/sprint3_runtime/store.py": "f39655bf2d087465ca14d9aa911ead68bfc7d042cdfdf0bb40f86bc25e88b41f",
+    "src/sprint3_runtime/tasklist.py": "83d1903d6407b453f855e01f73daa49a14e739d24ae4b5b0c5fad2db219a12d9",
     "src/sprint3_runtime/worker.py": "477446c166d62db68513981f4cb1a5263bfdceb6d47c26bc1057298fc4d36752",
     "src/sprint3_runtime/__init__.py": "465fd793f7deaaa9003579baaaec53b5ffe0c9205105ec72913d14ed01b526c5",
     "src/sprint3_runtime/__main__.py": "848abe04860b22f276768b000203493c06b67a5efb563db065032b194a5b9572"

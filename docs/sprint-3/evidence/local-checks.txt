@@ -132,6 +132,6 @@ test_valid_context_returns_current_version_without_writing_product (test_sprint3
 test_wrong_owner_does_not_leak_real_product_or_change_state (test_sprint3_runtime.Sprint3BusinessTests.test_wrong_owner_does_not_leak_real_product_or_change_state) ... ok
 
 ----------------------------------------------------------------------
-Ran 87 tests in 0.471s
+Ran 87 tests in 0.494s
 
 OK

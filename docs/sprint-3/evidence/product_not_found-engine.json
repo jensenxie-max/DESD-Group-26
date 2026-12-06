@@ -1,6 +1,6 @@
 {
   "scenario": "product_not_found",
-  "runId": "66e32a2c-e07a-4474-b231-b501e8a13451",
+  "runId": "61daeca0-ab3b-415b-8208-c42e668aeb3f",
   "engineExecuted": true,
   "assertions": [
     {
@@ -29,19 +29,19 @@
     {
       "processDefinitionId": "F2_ProducerProcess_S3",
       "processDefinitionName": "Producer stock and sale-date request | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:16.056Z",
-      "endDate": "2026-11-25T22:54:16.409Z",
+      "startDate": "2026-12-06T18:36:58.424Z",
+      "endDate": "2026-12-06T18:36:58.824Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760373",
-      "processDefinitionKey": "2251799813756726",
+      "processInstanceKey": "2251799813688981",
+      "processDefinitionKey": "2251799813685326",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760373",
+      "rootProcessInstanceKey": "2251799813688981",
       "tags": [],
       "businessId": null
     }
@@ -50,19 +50,19 @@
     {
       "processDefinitionId": "F2_Process_S3",
       "processDefinitionName": "F2 - Inventory and seasonal availability | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:16.082Z",
-      "endDate": "2026-11-25T22:54:16.416Z",
+      "startDate": "2026-12-06T18:36:58.439Z",
+      "endDate": "2026-12-06T18:36:58.834Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760387",
-      "processDefinitionKey": "2251799813756725",
+      "processInstanceKey": "2251799813688995",
+      "processDefinitionKey": "2251799813685325",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760387",
+      "rootProcessInstanceKey": "2251799813688995",
       "tags": [],
       "businessId": null
     }
@@ -73,36 +73,36 @@
       "product": null,
       "customerAvailability": null,
       "followUps": [],
-      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451"
+      "requestId": "product_not_found-61daeca0-ab3b-415b-8208-c42e668aeb3f"
     },
     {
       "label": "after rejected context",
       "product": null,
       "customerAvailability": null,
       "followUps": [],
-      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451"
+      "requestId": "product_not_found-61daeca0-ab3b-415b-8208-c42e668aeb3f"
     }
   ],
   "completedJobs": [
     {
-      "jobKey": "2251799813760383",
+      "jobKey": "2251799813688991",
       "elementId": "F2_RequestContext",
-      "processInstanceKey": "2251799813760373",
-      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "processInstanceKey": "2251799813688981",
+      "requestId": "product_not_found-61daeca0-ab3b-415b-8208-c42e668aeb3f",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760402",
+      "jobKey": "2251799813689010",
       "elementId": "F2_Load",
-      "processInstanceKey": "2251799813760387",
-      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "processInstanceKey": "2251799813688995",
+      "requestId": "product_not_found-61daeca0-ab3b-415b-8208-c42e668aeb3f",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760421",
+      "jobKey": "2251799813689029",
       "elementId": "F2_RejectContext",
-      "processInstanceKey": "2251799813760387",
-      "requestId": "product_not_found-66e32a2c-e07a-4474-b231-b501e8a13451",
+      "processInstanceKey": "2251799813688995",
+      "requestId": "product_not_found-61daeca0-ab3b-415b-8208-c42e668aeb3f",
       "state": "COMPLETED"
     }
   ],
@@ -118,7 +118,7 @@
     "followUpRequired": false,
     "loadedVersion": null,
     "product": null,
-    "productId": "context-66e32a2c-e07a-4474-b231-b501e8a13451",
+    "productId": "context-61daeca0-ab3b-415b-8208-c42e668aeb3f",
     "status": "context_rejected",
     "update": {
       "source": "producer"

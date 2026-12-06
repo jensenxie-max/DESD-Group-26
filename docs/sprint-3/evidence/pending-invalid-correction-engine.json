@@ -1,6 +1,6 @@
 {
   "scenario": "pending-invalid-correction",
-  "runId": "2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+  "runId": "3f290ff7-6ce9-4553-b830-67960720b438",
   "engineExecuted": true,
   "assertions": [
     {
@@ -37,19 +37,19 @@
     {
       "processDefinitionId": "F1_ProducerProcess_S3",
       "processDefinitionName": "Producer - Submit and correct product details | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:12.427Z",
-      "endDate": "2026-11-25T22:54:15.723Z",
+      "startDate": "2026-12-06T18:36:53.685Z",
+      "endDate": "2026-12-06T18:36:57.747Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760143",
-      "processDefinitionKey": "2251799813756723",
+      "processInstanceKey": "2251799813688745",
+      "processDefinitionKey": "2251799813685330",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760143",
+      "rootProcessInstanceKey": "2251799813688745",
       "tags": [],
       "businessId": null
     }
@@ -58,19 +58,19 @@
     {
       "processDefinitionId": "F1_Process_S3",
       "processDefinitionName": "F1 - Marketplace product validation and publication | Sprint 3",
-      "processDefinitionVersion": 3,
+      "processDefinitionVersion": 1,
       "processDefinitionVersionTag": null,
-      "startDate": "2026-11-25T22:54:12.772Z",
-      "endDate": "2026-11-25T22:54:15.730Z",
+      "startDate": "2026-12-06T18:36:54.398Z",
+      "endDate": "2026-12-06T18:36:57.751Z",
       "state": "COMPLETED",
       "suspendedDate": null,
       "hasIncident": false,
       "tenantId": "<default>",
-      "processInstanceKey": "2251799813760170",
-      "processDefinitionKey": "2251799813756724",
+      "processInstanceKey": "2251799813688774",
+      "processDefinitionKey": "2251799813685331",
       "parentProcessInstanceKey": null,
       "parentElementInstanceKey": null,
-      "rootProcessInstanceKey": "2251799813760170",
+      "rootProcessInstanceKey": "2251799813688774",
       "tags": [],
       "businessId": null
     }
@@ -83,19 +83,19 @@
       "followUps": [
         {
           "assignedRole": "Catalogue and producer support",
-          "createdAt": "2026-11-25T22:54:13.720735+00:00",
+          "createdAt": "2026-12-06T18:36:55.385302+00:00",
           "followUpRequired": true,
           "followUpStatus": "pending",
           "pendingReason": "provider_unavailable",
-          "productId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
-          "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+          "productId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
+          "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
           "status": "verification_pending",
-          "updatedAt": "2026-11-25T22:54:13.720735+00:00",
+          "updatedAt": "2026-12-06T18:36:55.385302+00:00",
           "verificationMode": "mock",
           "verificationStatus": "unavailable"
         }
       ],
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db"
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438"
     },
     {
       "label": "after follow-up retry",
@@ -105,47 +105,47 @@
         "category": "Vegetables",
         "certificationReference": "DEMO-VALID",
         "description": "Carrots sold by the box",
-        "endDate": "2026-11-30",
+        "endDate": "2026-12-31",
         "farmOrigin": "Demo Bristol farm",
         "name": "Local carrots",
         "organicClaim": true,
         "price": 2.5,
         "processedChangeIds": [],
         "producerId": "demo-producer",
-        "productId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+        "productId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
         "published": true,
         "quantity": 10,
-        "startDate": "2026-11-01",
+        "startDate": "2026-12-01",
         "version": 0
       },
       "customerAvailability": {
-        "product_id": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+        "product_id": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
         "version": 0,
         "available": 1
       },
       "followUps": [
         {
           "assignedRole": "Catalogue and producer support",
-          "createdAt": "2026-11-25T22:54:13.720735+00:00",
+          "createdAt": "2026-12-06T18:36:55.385302+00:00",
           "followUpNotes": "Controlled fixture recovery",
           "followUpRequired": false,
           "followUpStatus": "resolved",
           "pendingReason": null,
-          "productId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
-          "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+          "productId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
+          "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
           "status": "published",
-          "updatedAt": "2026-11-25T22:54:15.393867+00:00",
+          "updatedAt": "2026-12-06T18:36:57.376133+00:00",
           "verificationMode": "mock",
           "verificationOutcomeUsed": "verified",
           "verificationStatus": "verified"
         }
       ],
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db"
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438"
     }
   ],
   "taskCompletions": [
     {
-      "userTaskKey": "2251799813760155",
+      "userTaskKey": "2251799813688757",
       "elementId": "F1_Submit",
       "method": "REST user-task completion",
       "variables": {
@@ -156,8 +156,8 @@
           "farmOrigin": "Demo Bristol farm",
           "price": 2.5,
           "quantity": 10,
-          "startDate": "2026-11-01",
-          "endDate": "2026-11-30",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-31",
           "organicClaim": true,
           "allergens": [],
           "certificationReference": "DEMO-UNAVAILABLE"
@@ -166,7 +166,7 @@
       }
     },
     {
-      "userTaskKey": "2251799813760236",
+      "userTaskKey": "2251799813688840",
       "elementId": "F1_ReviewPending",
       "method": "REST user-task completion",
       "variables": {
@@ -176,7 +176,7 @@
       }
     },
     {
-      "userTaskKey": "2251799813760279",
+      "userTaskKey": "2251799813688883",
       "elementId": "F1_Edit",
       "method": "REST user-task completion",
       "variables": {
@@ -187,8 +187,8 @@
           "farmOrigin": "Demo Bristol farm",
           "price": 2.5,
           "quantity": 10,
-          "startDate": "2026-11-01",
-          "endDate": "2026-11-30",
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-31",
           "organicClaim": true,
           "allergens": [],
           "certificationReference": "DEMO-VALID"
@@ -199,101 +199,101 @@
   ],
   "completedJobs": [
     {
-      "jobKey": "2251799813760166",
+      "jobKey": "2251799813688770",
       "elementId": "F1_SendDetails",
-      "processInstanceKey": "2251799813760143",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688745",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760188",
+      "jobKey": "2251799813688792",
       "elementId": "F1_Validate",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760216",
+      "jobKey": "2251799813688820",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760229",
+      "jobKey": "2251799813688833",
       "elementId": "F1_Pending",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760254",
+      "jobKey": "2251799813688858",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760263",
+      "jobKey": "2251799813688867",
       "elementId": "F1_Correction",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760291",
+      "jobKey": "2251799813688897",
       "elementId": "F1_ResendDetails",
-      "processInstanceKey": "2251799813760143",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688745",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760305",
+      "jobKey": "2251799813688911",
       "elementId": "F1_Validate",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760327",
+      "jobKey": "2251799813688933",
       "elementId": "F1_Verify",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760337",
+      "jobKey": "2251799813688943",
       "elementId": "F1_Publish",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760344",
+      "jobKey": "2251799813688950",
       "elementId": "F1_Availability",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     },
     {
-      "jobKey": "2251799813760351",
+      "jobKey": "2251799813688957",
       "elementId": "F1_Notify",
-      "processInstanceKey": "2251799813760170",
-      "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+      "processInstanceKey": "2251799813688774",
+      "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
       "state": "COMPLETED"
     }
   ],
   "followUp": {
     "assignedRole": "Catalogue and producer support",
-    "createdAt": "2026-11-25T22:54:13.720735+00:00",
+    "createdAt": "2026-12-06T18:36:55.385302+00:00",
     "followUpNotes": "Controlled fixture recovery",
     "followUpRequired": false,
     "followUpStatus": "resolved",
     "pendingReason": null,
-    "productId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
-    "requestId": "pending-2d7c1b19-86d0-4b13-8e90-d0c0002a05db",
+    "productId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
+    "requestId": "pending-3f290ff7-6ce9-4553-b830-67960720b438",
     "status": "published",
-    "updatedAt": "2026-11-25T22:54:15.393867+00:00",
+    "updatedAt": "2026-12-06T18:36:57.376133+00:00",
     "verificationMode": "mock",
     "verificationOutcomeUsed": "verified",
     "verificationStatus": "verified"

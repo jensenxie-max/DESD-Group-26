@@ -45,25 +45,27 @@ For CLI usage, variables, message recovery and configuration, see [runtime instr
 
 ## Reproduce checks
 
+Start the configured Camunda engine and finish any active Sprint 3 walkthrough. From the repository root, run the scenarios and then verify the saved results. The date is the business date used by the scenarios.
+
 ```powershell
 $env:PYTHONPATH = 'src'
-python tools/build_sprint3_models.py --check
-python -m unittest discover -s tests -v
-python tools/run_sprint3_validation.py --date 2026-11-26
+python tools/run_sprint3_validation.py --date 2026-12-07
 python tools/verify_sprint3_delivery.py
 ```
 
-The validation command deploys current resources and creates real instances using a fresh local database. Actual user tasks are completed through REST. This is separate from manually completing Forms in Tasklist. The recovery case deliberately exits a worker process after SQLite commit but before job completion, then uses a new worker to finish the expired job.
+The validation command deploys both BPMN files and all four Forms, creates a fresh SQLite database and completes actual user tasks through REST. The [worker recovery record](evidence/worker-recovery-engine.json) follows a job across two workers. The first exits after committing the stock change, and the second finishes the same job without applying the change twice. Any worker diagnostic output stays in the run's local `work/` directory.
 
-[Engine summary](evidence/engine-validation.json), [delivery check](evidence/delivery-check.json), [traceability](traceability.md) and [LESP decisions](lesp-decisions.md) describe the recorded scope. `verify_sprint3_delivery.py` reads saved engine records and reruns local checks; it does not rerun engine scenarios.
+On 7 December 2026 (UTC+8), the [Camunda Run 8.10.9 validation](evidence/engine-validation.json) passed all 12 scenarios and 75 assertions. All 50 recorded process instances completed without incidents. The deployed [verification follow-up Form](../../models/sprint3/forms/F1-Verification-Follow-up.form) uses radio buttons for the decision and the simulated provider outcome. Its SHA-256 begins with `ccfa2688f112` and matches the engine summary.
 
-The 26 November check passed 87 Python tests and 12 real-engine scenarios containing 75 assertions. The engine source hashes identify the Sprint 3 runtime Python files and BPMN/Form resources; they do not cover every reused Sprint 2 dependency or the validation harness.
+The [delivery check](evidence/delivery-check.json) matched the saved run to its source files, checked the generated models and passed all 87 Python tests. The engine summary records hashes for the BPMN files, Forms and Sprint 3 runtime Python files. Its hash list excludes reused Sprint 2 dependencies and the validation script. The [26 November evidence](https://github.com/jensenxie-max/DESD-Group-26/tree/de7b3c351c74b02222500bbbc93d5bd1132b6c6e/docs/sprint-3/evidence) remains available for comparison. See [traceability](traceability.md) and [LESP decisions](lesp-decisions.md) for the requirements and design decisions.
 
-The separate [Tasklist walkthrough](evidence/tasklist-manual.json) used the actual UI to submit a product, retry verification with the simulated verified fixture, and change quantity from 10 to 6 (version 1). The [follow-up screenshot](evidence/tasklist-follow-up.jpg) shows the conditional result field and review notes. This UI run preceded the explicit verification-merge gateway refinement; the final gateway version was then deployed and passed all 12 engine scenarios. No human usability study is asserted.
+For UI behaviour, the [6 December Tasklist retest](evidence/tasklist-accessibility-2026-12-06.md#retest-after-the-two-accessibility-fixes) records keyboard and NVDA checks of the revised radio controls and focus recovery for invalid stock quantities. The [earlier Tasklist walkthrough](evidence/tasklist-manual.json) and its [follow-up screenshot](evidence/tasklist-follow-up.jpg) show the previous Form and predate the verification-merge gateway revision.
 
 ## Cloud models
 
 The [Sprint 3 - BPMN and Forms](https://hub.camunda.io/workspaces/6cff561b-29d5-4c4a-9bc7-dc15b15e3de3/projects/82f487f8-5865-49bb-8455-733bf3af2b7c/folders/86263f2b-fd25-4bcb-8c99-a69f94431008) contains both diagrams and four Forms. [F1](https://hub.camunda.io/diagrams/f736c0da-54fd-4605-9364-578acc0b2c96--f1-sprint3) and [F2](https://hub.camunda.io/diagrams/334bc78a-0daf-487c-8aa5-cc8d9fd39aad--f2-sprint3) each showed Problems 0 in the cloud modeling check. Cloud import is separate from the local engine deployment recorded above. The superseded initial F1 import was moved to Recently deleted on 1 December 2026.
+
+The [F1 screenshot from Camunda Web Modeler](evidence/camunda-f1.jpg) shows the producer submitting product details and waiting for the marketplace response. The Problems panel shows zero issues for that model check.
 
 ## Reproducibility and retained limits
 

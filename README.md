@@ -59,6 +59,8 @@ The [tutor-confirmation task #4](https://github.com/jensenxie-max/DESD-Group-26/
 | [`docs/sprint-1/Group-26-Sprint-1-Contribution-Matrix.docx`](docs/sprint-1/Group-26-Sprint-1-Contribution-Matrix.docx) | Group-provided Sprint 1 contribution matrix |
 | [`models/strategic/`](models/strategic/) | Current strategic BPMN source, readable PNG and opening instructions |
 | [`docs/sprint-1/submission-checklist.md`](docs/sprint-1/submission-checklist.md) | Video ZIP contents, access checks and contribution matrix completion |
+| [Sprint 2](docs/sprint-2/README.md) | Operational models, review video status and submission notes |
+| [Sprint 3](docs/sprint-3/README.md) | Executable models, Forms, demonstration instructions and validation results |
 
 The strategic model has one canonical repository location: `models/strategic/`. Local working exports under `outputs/` are not a second tracked copy.
 
@@ -71,7 +73,7 @@ The strategic model has one canonical repository location: `models/strategic/`. 
 - Scope, source traceability, a 12-item prioritised backlog and Sprint 1 plan are available in [`docs/sprint-1/README.md`](docs/sprint-1/README.md).
 - Model review (#5) is marked complete in GitHub. The scope-approval record in #4 is inconsistent and still needs the actual decision recorded. The group-provided Sprint 1 contribution matrix is available in `docs/sprint-1/`.
 - The [Sprint 1 board](https://github.com/users/jensenxie-max/projects/2) opens without signing in. Repository and board public access were verified on 29 October 2026.
-- Video recording is complete according to the group. Blackboard upload has not yet been confirmed.
+- The group reported that the Sprint 1 video was recorded. Blackboard upload has not yet been confirmed.
 - F1/F2 operational drafts now exist in Camunda; the saved 11 November exports remain non-executable. The Sprint 1 strategic baseline remains available alongside the current colour revision in `models/strategic/`.
 
 ### Sprint 2 implementation on 18 November 2026
@@ -84,11 +86,11 @@ Double-click [Run-Sprint2.cmd](Run-Sprint2.cmd) for a manual Tasklist walkthroug
 
 The [SD/SR models](models/istar/README.md), [technical model review](docs/sprint-2/model-review-2026-11-18.md) and [traceability register](docs/sprint-2/traceability.md) cover the enterprise context and selected functionality. [Current verification](docs/sprint-2/evidence/implementation-check-2026-11-18.json) records 58 Python tests and 45 passing engine assertions across seven scenarios.
 
-Four individual GitHub upload packages are available under `outputs/sprint2-github-2026-11-18/`; see [who uploads what](docs/sprint-2/individual-files-2026-11-18.txt). These files have been prepared locally. Remote upload, each member's own review/contribution, final video and Blackboard submission remain group actions.
+All 103 paths from the [four Sprint 2 upload packages](docs/sprint-2/README.md#github-files) are present in the repository. The **Sprint 2 review video is complete**. The group confirmed recording on 19 November 2026. The [submission notes](docs/sprint-2/README.md#group-review-and-delivery) list the MP4 and links for the group ZIP. Blackboard submission has not been confirmed.
 
 ### Earlier preparation on 11 November 2026
 
-See the [Thursday preparation pack](docs/sprint-2/README.md) for four individual work cards, F1/F2 field contracts, a node-specific Camunda review and a local Python business-rule example with tests. These preparation materials still need individual review and actual work records.
+The [F1 field contract](docs/sprint-2/f1-contract.json) and [F2 field contract](docs/sprint-2/f2-contract.json) document the planned Form inputs. The [Camunda review](docs/sprint-2/camunda-review.md) records the model changes.
 
 Three Camunda Forms are now saved and linked: F1 submission, F1 correction, and F2 stock and sale dates. F2 also has a new producer input task. Form Preview checks and variable-mapping checks passed; current exports and preview evidence are in `review-evidence/forms-2026-11-11/`.
 
@@ -103,7 +105,9 @@ These earlier files were preparation and Form Preview evidence. They do not prov
 
 ## Sprint 3 - BPMN and Forms
 
-Use [the Sprint 3 technical baseline](docs/sprint-3/README.md) and [new executable models](models/sprint3/README.md). This iteration adds verification follow-up recovery/cancellation, safe stock-context rejection, explicit message-delivery observations and a controlled worker-process interruption test. Sprint 2 resources and dated evidence remain unchanged. Start the manual walkthrough with [Run-Sprint3.cmd](Run-Sprint3.cmd). Current checks and real-engine records are under [Sprint 3 evidence](docs/sprint-3/evidence/engine-validation.json).
+The [Sprint 3 guide](docs/sprint-3/README.md) covers product verification, stock updates and worker recovery. See the [executable F1/F2 models](models/sprint3/README.md) and the [F1 model screenshot](docs/sprint-3/evidence/camunda-f1.jpg). Use [Run-Sprint3.cmd](Run-Sprint3.cmd) for the manual Tasklist walkthrough.
+
+On 7 December 2026 (UTC+8), Camunda Run 8.10.9 deployed both BPMN models and all four Forms, including the revised verification follow-up Form. The [engine run](docs/sprint-3/evidence/engine-validation.json) passed 75 assertions across 12 scenarios. All 50 recorded process instances completed without incidents. The [delivery check](docs/sprint-3/evidence/delivery-check.json) passed the static model check and all 87 Python tests.
 
 ## Working Practices
 

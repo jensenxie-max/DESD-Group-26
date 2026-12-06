@@ -31,7 +31,7 @@ These are selected phrases from NVDA's actual input/output log. Voice-switch com
 - Stored stock changed from 10 at version 0 to 6 at version 1. The customer-availability projection reached version 1. Sale dates stayed 1–31 December 2026.
 - The run covers the listed actions in one browser and reader combination. Representative-producer testing, other assistive technology configurations and a comprehensive accessibility evaluation remain open.
 
-The [earlier Tasklist walkthrough](tasklist-manual.json) predates the final verification-merge gateway revision. The [engine validation summary](engine-validation.json) separately records automated completion of genuine user tasks through REST. The [W3C form notification guidance](https://www.w3.org/WAI/tutorials/forms/notifications/) informed the error checks.
+The [earlier Tasklist walkthrough](tasklist-manual.json) predates the final verification-merge gateway revision. The [26 November engine validation](https://github.com/jensenxie-max/DESD-Group-26/blob/de7b3c351c74b02222500bbbc93d5bd1132b6c6e/docs/sprint-3/evidence/engine-validation.json) separately records automated completion of genuine user tasks through REST. The [W3C form notification guidance](https://www.w3.org/WAI/tutorials/forms/notifications/) informed the error checks.
 
 ## Retest after the two accessibility fixes
 
